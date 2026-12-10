@@ -1,11 +1,10 @@
 # Saudi Real Estate Open Data (بيانات العقار المفتوحة)
 
 <p align="center">
-  <a href="https://rega.gov.sa"><img src="" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
+  <a href="https://rega.gov.sa"><img src="assets/logos/rega-logo.png" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://moj.gov.sa"><img src="" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
+  <a href="https://moj.gov.sa"><img src="assets/logos/moj-logo.png" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
 </p>
-<p align="center"><sub>Logo images and outbound links are served through my analytics tracker to count page views and clicks. No personal data is collected.</sub></p>
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: KSA Open Data License](https://img.shields.io/badge/data-KSA%20Open%20Data%20License-green.svg)](LICENSE-DATA.md)

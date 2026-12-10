@@ -1,9 +1,9 @@
 # Data Dictionary
 
 <p align="center">
-  <a href="https://rega.gov.sa"><img src="" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
+  <a href="https://rega.gov.sa"><img src="../assets/logos/rega-logo.png" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://moj.gov.sa"><img src="" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
+  <a href="https://moj.gov.sa"><img src="../assets/logos/moj-logo.png" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
 </p>
 
 Machine-readable field catalog for all 159 CSV files. Generated from [`registry.db`](#registry-database) built by [`scripts/build_registry.py`](../scripts/build_registry.py).

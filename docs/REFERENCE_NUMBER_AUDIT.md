@@ -1,8 +1,8 @@
 # Ministry of Justice (MOJ; وزارة العدل) Real Estate Reference Number Audit
 <p align="center">
-  <a href="https://rega.gov.sa"><img src="" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
+  <a href="https://rega.gov.sa"><img src="../assets/logos/rega-logo.png" height="50" alt="REGA - Real Estate General Authority (الهيئة العامة للعقار)"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://moj.gov.sa"><img src="" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
+  <a href="https://moj.gov.sa"><img src="../assets/logos/moj-logo.png" height="50" alt="MOJ - Ministry of Justice (وزارة العدل)"></a>
 </p>
 
 **Date:** 2026-03-12
