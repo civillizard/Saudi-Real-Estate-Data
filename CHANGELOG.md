@@ -12,6 +12,12 @@ Format: date-based versions. Each entry lists new data added, corrections, and d
 
 ---
 
+## 2026-12-30 (second update) — Five mis-titled MOJ files removed
+
+- **Removed** from `moj/real-estate/`: `MOJ-Ownership-Men-2025-Q1.csv`, `-Q2.csv` and `-Q3.csv` (they held the women's figures), `MOJ-RE-Operations-2025-Q1.csv` (the Grant-Alternative file) and `MOJ-RE-Operations-2025-Q3.csv` (the Compensation file). MOJ published them under the wrong titles.
+- **No data is lost:** each one was byte for byte the same as a correctly named file that stays: `MOJ-Ownership-Rate-Women-2025-Q1` to `Q3`, `MOJ-Grant-Alternative-2025-Q1` and `MOJ-Compensation-2025-Q3`.
+- The files are still in release `v2026-12-30`, which was made before this change.
+
 ## 2026-12-30 — Corrected MOJ files · MOJ 2026 Q3 · SAMA Aug to Oct 2026 · GASTAT monthly CPI
 
 Full details: [docs/release-notes-v2026-12-30.md](docs/release-notes-v2026-12-30.md)

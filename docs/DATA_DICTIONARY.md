@@ -107,7 +107,6 @@ Available in multiple formats:
 | `ownership` | 3 | 5,210 | 6 | 2025 Q1–Q3 | Ownership rate statistics |
 | `index` | 3 | 3,002 | 13–15 | 2018–2021 | Historical price indices (pivot-table exports) |
 | `update_old_deed` | 3 | 1,315 | 6 | 2025 Q1–Q3 | Old deed modifications |
-| `ownership_men` | 3 | 416 | 6 | 2025 | Male ownership rates by city |
 | `merge_deed` | 3 | 37 | 6 | 2025 Q1–Q3 | Title deed merging |
 
 ### REGA Categories

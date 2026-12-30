@@ -230,7 +230,6 @@ Individual transaction-level records for various real estate operations processe
 | **POA RE Fund** | وكالات صندوق التنمية العقارية | 2 (Q1+Q3 2025) | 7,061 | RE Development Fund power of attorney |
 | **Ownership** | نسب ومعدلات التملك العقاري | 3 (Q1-Q3 2025) | 5,210 | Ownership rate statistics |
 | **Old Deed Updates** | تعديل صك قديم | 3 (Q1-Q3 2025) | 1,315 | Old title deed modifications |
-| **Ownership Men** | التملك العقاري للأفراد الرجال | 3 (Q1-Q3 2025) | 417 | Titled as male ownership, but the 2025 Q1 to Q3 files hold the women's figures (special schema) |
 | **Merge Deed** | دمج صكوك | 3 (Q1-Q3 2025) | 38 | Title deed merging |
 
 #### Special Schemas
@@ -257,7 +256,7 @@ Individual transaction-level records for various real estate operations processe
 | Decision Date (Hijri) | تاريخ القرارهجري | date |
 | Reference Number | الرقم المرجعي | numeric |
 
-**Ownership Men (Aggregate):**
+**Ownership Rate Women (Aggregate):**
 | Column | Arabic | Type |
 |--------|--------|------|
 | Region | المنطقة | text |

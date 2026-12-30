@@ -12,7 +12,7 @@
 
 🌐 [النسخة العربية](README-AR.md)
 
-Consolidated open data from Saudi Arabia's **Ministry of Justice (MOJ; وزارة العدل)**, **Real Estate General Authority (REGA; الهيئة العامة للعقار)**, **KAPSARC**, **GASTAT**, **CMA** and **SAMA (Saudi Central Bank)**, covering **15.7 million** rows across **1,179 CSV files**. Sale records run from 2020 to September 2026.
+Consolidated open data from Saudi Arabia's **Ministry of Justice (MOJ; وزارة العدل)**, **Real Estate General Authority (REGA; الهيئة العامة للعقار)**, **KAPSARC**, **GASTAT**, **CMA** and **SAMA (Saudi Central Bank)**, covering **15.7 million** rows across **1,174 CSV files**. Sale records run from 2020 to September 2026.
 
 Saudi real estate data is scattered across multiple government portals, published in inconsistent formats with Arabic-only headers and undocumented schema changes. This project consolidates it into one place with clean documentation, a self-describing metadata registry, quality audits, and initial analysis — making it usable for researchers, analysts, investors, and developers.
 
@@ -46,7 +46,7 @@ This is an experiment in progress. I'm exploring what use cases, correlations, a
 | Source | Category | Files | Rows | Period | Description |
 |--------|----------|-------|------|--------|-------------|
 | **MOJ** | Sales transactions | 27 | 1,504,700 | 2020 – Q3 2026 | Individual sale records: price, area, location, classification, reference number |
-| **MOJ** | RE operations (36 types) | 252 | 9,733,000 | 2024 – Q3 2026 | Mortgages, seizures, transfers, real-estate POAs, enforcement, grants, compensation, deed updates, mergers, divisions |
+| **MOJ** | RE operations (35 types) | 247 | 9,732,000 | 2024 – Q3 2026 | Mortgages, seizures, transfers, real-estate POAs, enforcement, grants, compensation, deed updates, mergers, divisions |
 | **MOJ** | Monthly files | 87 | 2,791,000 | 2023 – Oct 2026 | Monthly operation counts, POAs issued and annulled (`moj/monthly/`) |
 | **MOJ** | Market indices | 13 | 16,200 | 2018–2021 | Historical price indices by region, city, district |
 | **MOJ** | POA (non-RE) | 38 | 1,127,000 | 2024–2026 | Power-of-attorney datasets outside the real-estate taxonomy: courts, banks, vehicles and others (`moj/poa-other/`) |
@@ -63,7 +63,7 @@ This is an experiment in progress. I'm exploring what use cases, correlations, a
 | **GASTAT** | Other | 32 | 21,900 | 2014–2025 | Real estate price index, 2022 census housing tables, earlier CPI tables |
 | **SAMA** | Finance & mortgage tables | 10 | 1,200 | 2009–2025 | Bank RE loans, new mortgages by type, finance company exposure, REDF lending, CPI housing |
 | **SAMA** | Full monthly bulletins | 408 | 110,500 | Feb, Aug, Sep, Oct 2026 editions | Every sheet of the bulletin as CSV, 102 per edition |
-| | **Total** | **1,179 CSVs** | **~15,700,000** | | Not counting `data/` |
+| | **Total** | **1,174 CSVs** | **~15,700,000** | | Not counting `data/` |
 
 ### Key Numbers
 
@@ -72,7 +72,7 @@ This is an experiment in progress. I'm exploring what use cases, correlations, a
 - **86% residential**, 10% commercial, 4% agricultural, <0.1% industrial
 - **Riyadh Region** leads: 33% of all transactions, 53% of total value over 2020 – Q3 2026. Riyadh city is almost absent from the 2026 files (see [Known Limitations](#known-limitations), point 13)
 - **Top 5 cities:** Riyadh (334K deals), Jeddah (180K), Buraydah (65K), Madinah (58K), Makkah (58K)
-- **36 transaction categories** beyond sales: mortgages, seizures, property divisions, POAs, enforcement (3 sub-types), grants, compensation, ownership rates, monthly aggregates, and more
+- **35 transaction categories** beyond sales: mortgages, seizures, property divisions, POAs, enforcement (3 sub-types), grants, compensation, ownership rates, monthly aggregates, and more
 
 ---
 
@@ -146,7 +146,7 @@ See [notebooks/](notebooks/) for the full code and analysis.
 ```
 ├── moj/                              # Ministry of Justice data
 │   ├── sales/                        # 27 quarterly sales files + 13 historical index files (2018–2026)
-│   ├── real-estate/                  # 252 files across 36 operation categories (2024–2026)
+│   ├── real-estate/                  # 247 files across 35 operation categories (2024–2026)
 │   ├── monthly/                      # 87 monthly files (operation counts + POAs, 2023–2026)
 │   └── poa-other/                    # 38 power-of-attorney files outside real estate
 ├── rega/                             # Real Estate General Authority data
@@ -262,7 +262,7 @@ We've audited the data thoroughly and documented what it **can't** do — so you
 
 13. **Riyadh city has left the MOJ sales files.** REGA and MOJ announced on 19 May 2026 that property transactions in Riyadh city run only through the Real Estate Registry (السجل العقاري). Other cities are to follow. Riyadh city deals in these files: 15,626 in 2025 Q1, 4,828 in 2025 Q4, 2,889 in 2026 Q1, 1,676 in 2026 Q2 and 1 in 2026 Q3. **Do not read a national or Riyadh trend from these files without this.** We have no deal-level source for the Registry.
 
-14. **MOJ files whose title does not match the content, kept as they are.** `MOJ-Ownership-Men-2025-Q1` to `Q3` hold the women's figures (same content as `MOJ-Ownership-Rate-Women`). `MOJ-RE-Operations-2025-Q1.csv` is the Grant-Alternative file and `MOJ-RE-Operations-2025-Q3.csv` is the Compensation file. Two series are also stored under two names: Enforcement-Sale and Enforcement-Sell-Property for 2025, and `real-estate/MOJ-RE-Operations-YYYY-MNN` and `monthly/MOJ-Monthly-Operations-YYYY-MM`. Count each once. The file and row counts in this README include both copies.
+14. **Two MOJ series stored under two names, and five files removed.** Until 30 December 2026 five files here had a title that did not match the content: `MOJ-Ownership-Men-2025-Q1` to `Q3` held the women's figures (same content as `MOJ-Ownership-Rate-Women`), `MOJ-RE-Operations-2025-Q1.csv` was the Grant-Alternative file and `MOJ-RE-Operations-2025-Q3.csv` was the Compensation file. We removed them; the correctly named files stay. MOJ published these files under the wrong titles. The men's owner counts and rates are in `MOJ-Ownership-Rate-Men`. Two series are stored under two names: Enforcement-Sale and Enforcement-Sell-Property for 2025, and `real-estate/MOJ-RE-Operations-YYYY-MNN` and `monthly/MOJ-Monthly-Operations-YYYY-MM`. Count each once. The file and row counts in this README include both copies.
 
 ---
 
@@ -444,8 +444,8 @@ This repository is structured for automated consumption:
 Dataset: Saudi Real Estate Open Data
 Coverage: 2020 to 2026 Q3 (sales), 13 administrative regions
 Sources: MOJ, REGA, KAPSARC, GASTAT, CMA, SAMA
-Records: ~15,700,000 rows across 1,179 CSV files
-Categories: Sales (1.50M), 36 real-estate operation types (9.73M),
+Records: ~15,700,000 rows across 1,174 CSV files
+Categories: Sales (1.50M), 35 real-estate operation types (9.73M),
   monthly operations and POAs (2.79M), non-real-estate POAs (1.13M)
 Formats: CSV (UTF-8-BOM, comma-delimited), SQLite registry, JSON catalog
 Language: Arabic headers with English canonical mappings in registry
