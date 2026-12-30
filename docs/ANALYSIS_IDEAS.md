@@ -346,7 +346,7 @@
 
 ### 39. The 2023 dip — uniform or localized?
 - **Data needed:** MOJ sales by city/quarter
-- **Approach:** Was the 47% volume drop (281K → 140K) uniform across regions, or concentrated? Did prices also drop, or just volume? Schema changed in 2023 — was it a data issue?
+- **Approach:** Was the 35% volume drop from 2021 (282K → 184K, corrected December 2026) uniform across regions, or concentrated? Did prices also drop, or just volume? Schema changed in 2023 — was it a data issue?
 - **Feasibility:** High
 - **Uniqueness:** High — nobody has explained this publicly
 - **Commercial potential:** Medium — market understanding
@@ -630,7 +630,7 @@ These are commercial competitors / quality references rather than ingestion targ
 
 **Most compelling first artifacts (rank order):**
 
-1. **A4 — "The 2023 Dip" investigation** (single notebook + writeup). The 47% volume drop from 281K→140K transactions in 2023 has no public explanation. We have the data to explain it. High narrative draw → likely picks up press / Argaam coverage.
+1. **A4 — "The 2023 Dip" investigation** (single notebook + writeup). The 35% volume drop from 282K transactions in 2021 to 184K in 2023 (corrected December 2026) has no public explanation. We have the data to explain it. High narrative draw → likely picks up press / Argaam coverage.
 2. **A1 — National transaction volume + emerging cities** dashboard (interactive HTML, AR+EN). Recurring quarterly artifact; sets a publication cadence.
 3. **A4 + A10 + B3 — White Land Tax impact study** (long-form analysis). Defines the methodology for measuring policy impact; positions Asl as the policy-analytics layer.
 4. **B1 — Builder/developer health composite** (per-region scorecard, refreshed quarterly). The "vendor diligence" use case for buyers commissioning new builds.

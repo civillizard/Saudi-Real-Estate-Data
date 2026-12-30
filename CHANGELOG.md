@@ -12,6 +12,32 @@ Format: date-based versions. Each entry lists new data added, corrections, and d
 
 ---
 
+## 2026-12-30 — Corrected MOJ files · MOJ 2026 Q3 · SAMA Aug to Oct 2026 · GASTAT monthly CPI
+
+Full details: [docs/release-notes-v2026-12-30.md](docs/release-notes-v2026-12-30.md)
+
+### Corrections
+
+- **`moj/sales/MOJ-Sales-2025-Q2.csv`** held 2024 Q2 deals since the 9 April 2026 update, which this changelog called a "minor correction". It is now the right file: 42,518 deals (was 47,518).
+- **`moj/real-estate/MOJ-Release-Seizure-2025-Q2.csv.gz`** held seizure records since the same update. Now 145,647 release records (was 240,655).
+- **Three `MOJ-Enforcement-*-2026-Q1.csv` files** held 2025 Q4. Replaced with the corrected files from MOJ.
+- **Removed two duplicates:** `MOJ-Seizure-2025-Q3.csv.gz` (same as Part1) and `MOJ-RE-Operations-2025-Q2.csv.gz` (same as Transfers 2025 Q2).
+- **README numbers:** 2023 has 183,788 deals, not 139,697, and the 2020–2025 value is SAR 1,469.6 billion, not 1,426.8. The 2023 Q1 file had been left out.
+- **Riyadh city:** the MOJ sales files hold almost no Riyadh city deals in 2026 (1 in Q3), after the move to the Real Estate Registry. See the release notes.
+
+### Data
+
+- **MOJ, 43 new files (3,349,418 rows):** 31 real-estate files for 2026 Q3, sales for 2026 Q2 and Q3, monthly files for August to October 2026, and POAs issued for January, February, March and May 2023.
+- **SAMA:** full monthly bulletins of August, September and October 2026 (102 sheets each). October is SAMA's corrected version of 1 December.
+- **GASTAT:** `gastat/GASTAT-CPI-Monthly-2023base/`, monthly CPI 2013 to November 2026, national and regional, with housing rents.
+- **REGA:** `rega_bulletin_timeseries.csv` now covers January to November 2026 (877 rows, was 113) and has two new columns.
+
+### How we follow the sources
+
+- Corrected files at a new portal address are found, and held for review before they replace anything.
+- MOJ files are checked for dates that match their name and for content that repeats another file.
+- See "How We Handle Changes at the Source" in the README.
+
 ## 2026-09-14 — MOJ through July 2026 · REGA Q1-2026 rental · KAPSARC ODS datasets · CMA statistical bulletins
 
 ### Data
@@ -283,8 +309,8 @@ REGA's Real Estate General Authority publishes monthly bulletins and quarterly i
 ### Data Corrections
 - **MOJ-Transfers-2025-Q2.csv:** 93 KB → 23.5 MB — was a stub file, now contains full quarterly transfer (إفراغ) data
 - **MOJ-Transfers-2025-Q3.csv:** 96 KB → 27.8 MB — same issue, now complete
-- **MOJ-Release-Seizure-2025-Q2.csv:** 15.1 MB → 25.0 MB — expanded with additional records
-- **MOJ-Sales-2025-Q2.csv:** 5.6 MB → 6.2 MB — minor correction (+586 KB)
+- **MOJ-Release-Seizure-2025-Q2.csv:** 15.1 MB → 25.0 MB — expanded with additional records *(this was wrong: see 2026-12-30)*
+- **MOJ-Sales-2025-Q2.csv:** 5.6 MB → 6.2 MB — minor correction (+586 KB) *(this was wrong: see 2026-12-30)*
 - **Total:** 303 CSVs, ~7.48M rows
 
 ### Tools

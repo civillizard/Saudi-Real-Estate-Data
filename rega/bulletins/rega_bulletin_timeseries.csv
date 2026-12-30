@@ -1,114 +1,878 @@
-month,publication_date,section,indicator,segment,sub_type,region,region_rank,metric,value,unit,mom_pct,yoy_pct,source_pdf
-2026-03,2026-04-16,sales,txn_count,residential,,,,txn_count,14222,count,-22,-52,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,txn_count,non_residential,,,,txn_count,1500,count,-30,-52,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,txn_value,residential,,,,txn_value,12032001214,SAR,-18,-67,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,txn_value,non_residential,,,,txn_value,7344728375,SAR,-22,-60,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,avg_area,residential,,,,avg_area,408,m2,-1,-5,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,avg_area,non_residential,,,,avg_area,27219,m2,-35,2,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,avg_txn_value,residential,,,,avg_txn_value,741183,SAR,-2,-5,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,sales,avg_txn_value,non_residential,,,,avg_txn_value,2616062,SAR,6,2,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,contract_count,residential,,,,contract_count,181951,count,-32,1,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,contract_count,non_residential,,,,contract_count,46737,count,-29,-2,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,transaction_count,residential,,,,transaction_count,205466,count,-39,-2,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,transaction_count,non_residential,,,,transaction_count,69320,count,-35,-3,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,transaction_value,residential,,,,transaction_value,4059120740,SAR,-42,7,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,rental,transaction_value,non_residential,,,,transaction_value,3600262979,SAR,-38,6,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,land,,,txn_count,7720,count,-27,-59,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,duplex,,,txn_count,641,count,-8,-19,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,floor,,,txn_count,707,count,-7,-23,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,apartment,,,txn_count,3529,count,-23,-43,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,villa,,,txn_count,1277,count,0,-36,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_count,residential,other,,,txn_count,348,count,-23,-36,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,land,,,txn_value,5867170725,SAR,-23,-76,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,duplex,,,txn_value,729719384,SAR,-8,-28,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,floor,,,txn_value,672003741,SAR,5,-22,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,apartment,,,txn_value,2372674356,SAR,-21,-48,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,villa,,,txn_value,1937149986,SAR,-2,-61,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,txn_value,residential,other,,,txn_value,453283022,SAR,-27,-67,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,land,,,avg_area,554,m2,2,3,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,duplex,,,avg_area,298,m2,-2,-6,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,floor,,,avg_area,199,m2,-2,0,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,apartment,,,avg_area,163,m2,0,0,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,villa,,,avg_area,423,m2,-1,3,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_area,residential,other,,,avg_area,304,m2,-12,-64,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,579076,SAR,-11,-5,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1182544,SAR,3,-5,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,902015,SAR,6,2,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,676705,SAR,3,-6,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1453207,SAR,-6,-29,2026-03-monthly-bulletin.pdf
-2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,844698,SAR,-26,-46,2026-03-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,txn_count,residential,,,,txn_count,18347,count,-8,-45,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,txn_count,non_residential,,,,txn_count,2132,count,-9,-42,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,txn_value,residential,,,,txn_value,14649041984,SAR,-16,-56,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,txn_value,non_residential,,,,txn_value,9385400309,SAR,-14,-57,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,avg_area,residential,,,,avg_area,411,m2,-3,-4,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,avg_area,non_residential,,,,avg_area,42082,m2,63,65,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,avg_txn_value,residential,,,,avg_txn_value,759732,SAR,0,-3,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,sales,avg_txn_value,non_residential,,,,avg_txn_value,2471395,SAR,-7,-17,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,contract_count,residential,,,,contract_count,266273,count,-5,37,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,contract_count,non_residential,,,,contract_count,65639,count,-14,28,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,transaction_count,residential,,,,transaction_count,338321,count,8,52,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,transaction_count,non_residential,,,,transaction_count,107361,count,0,43,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,transaction_value,residential,,,,transaction_value,7020477703,SAR,11,85,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,rental,transaction_value,non_residential,,,,transaction_value,5810580533,SAR,2,75,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,land,,,txn_count,10574,count,-10,-50,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,duplex,,,txn_count,697,count,-5,-22,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,floor,,,txn_count,757,count,3,-28,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,apartment,,,txn_count,4590,count,-7,-39,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,villa,,,txn_count,1275,count,-10,-45,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_count,residential,other,,,txn_count,454,count,-1,-22,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_value,residential,land,,,txn_value,7613922197,SAR,-17,-62,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_value,residential,floor,,,txn_value,637764162,SAR,-6,-36,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_value,residential,apartment,,,txn_value,3003454829,SAR,-6,-42,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_value,residential,villa,,,txn_value,1985169303,SAR,-30,-60,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,txn_value,residential,other,,,txn_value,618874766,SAR,-22,-24,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,land,,,avg_area,544,m2,-3,-1,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,duplex,,,avg_area,305,m2,2,-3,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,floor,,,avg_area,203,m2,1,4,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,apartment,,,avg_area,164,m2,0,0,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,villa,,,avg_area,428,m2,-3,4,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_area,residential,other,,,avg_area,347,m2,5,-38,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,653213,SAR,0,2,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1143870,SAR,-2,-15,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,850722,SAR,-3,1,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,655481,SAR,-1,-5,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1538927,SAR,-1,-22,2026-02-monthly-bulletin.pdf
-2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,1147241,SAR,30,-7,2026-02-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,txn_count,residential,,,,txn_count,20026,count,-14,-38,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,txn_count,non_residential,,,,txn_count,2346,count,-29,-35,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,txn_value,residential,,,,txn_value,17524380411,SAR,-38,-44,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,txn_value,non_residential,,,,txn_value,10964559946,SAR,-62,-29,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,avg_area,residential,,,,avg_area,423,m2,0,-1,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,avg_area,non_residential,,,,avg_area,25762,m2,68,7,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,avg_txn_value,residential,,,,avg_txn_value,758877,SAR,-12,-5,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,sales,avg_txn_value,non_residential,,,,avg_txn_value,2665798,SAR,-40,5,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,land,,,txn_count,11747,count,-20,-43,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,duplex,,,txn_count,735,count,-5,-16,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,floor,,,txn_count,737,count,7,-34,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,apartment,,,txn_count,4926,count,-5,-31,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,villa,,,txn_count,1424,count,3,-36,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_count,residential,other,,,txn_count,457,count,-14,-10,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,land,,,txn_value,9171316389,SAR,-53,-50,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,duplex,,,txn_value,843972031,SAR,2,-27,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,floor,,,txn_value,676495985,SAR,8,-33,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,apartment,,,txn_value,3202796859,SAR,-5,-36,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,villa,,,txn_value,2835306187,SAR,38,-43,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,txn_value,residential,other,,,txn_value,794492959,SAR,-64,-22,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,land,,,avg_area,561,m2,3,4,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,duplex,,,avg_area,301,m2,1,-8,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,floor,,,avg_area,201,m2,2,3,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,apartment,,,avg_area,163,m2,4,1,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,villa,,,avg_area,440,m2,4,9,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_area,residential,other,,,avg_area,330,m2,-5,-51,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,654179,SAR,-24,1,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1165981,SAR,8,-9,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,877629,SAR,-1,0,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,661496,SAR,2,-7,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1558847,SAR,4,-22,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,881147,SAR,7,-49,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,contract_count,residential,,,,contract_count,281042,count,-4,17,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,contract_count,non_residential,,,,contract_count,76528,count,9,23,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,transaction_count,residential,,,,transaction_count,313324,count,-2,4,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,transaction_count,non_residential,,,,transaction_count,107335,count,10,8,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,transaction_value,residential,,,,transaction_value,6301930858,SAR,-3,-3,2026-01-monthly-bulletin.pdf
-2026-01,2026-03-31,rental,transaction_value,non_residential,,,,transaction_value,5673828669,SAR,63,-17,2026-01-monthly-bulletin.pdf
+month,publication_date,section,indicator,segment,sub_type,region,region_rank,metric,value,unit,mom_pct,yoy_pct,source_pdf,prev_month_value,year_ago_value
+2026-01,2026-03-31,sales,txn_count,residential,,,,txn_count,20026,count,-14,-38,2026-01-monthly-bulletin.pdf,23275,32417
+2026-01,2026-03-31,sales,txn_count,non_residential,,,,txn_count,2346,count,-29,-35,2026-01-monthly-bulletin.pdf,3322,3623
+2026-01,2026-03-31,sales,txn_value,residential,,,,txn_value,17524380411,SAR,-38,-44,2026-01-monthly-bulletin.pdf,28487209577,31392425480
+2026-01,2026-03-31,sales,txn_value,non_residential,,,,txn_value,10964559946,SAR,-62,-29,2026-01-monthly-bulletin.pdf,28677138525,15549861631
+2026-01,2026-03-31,sales,avg_area,residential,,,,avg_area,423,m2,0,-1,2026-01-monthly-bulletin.pdf,425,426
+2026-01,2026-03-31,sales,avg_area,non_residential,,,,avg_area,25762,m2,68,7,2026-01-monthly-bulletin.pdf,15330,24183
+2026-01,2026-03-31,sales,avg_txn_value,residential,,,,avg_txn_value,758877,SAR,-12,-5,2026-01-monthly-bulletin.pdf,862870,801331
+2026-01,2026-03-31,sales,avg_txn_value,non_residential,,,,avg_txn_value,2665798,SAR,-40,5,2026-01-monthly-bulletin.pdf,4416850,2548876
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,land,,,txn_count,11747,count,-20,-43,2026-01-monthly-bulletin.pdf,14726,20549
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,duplex,,,txn_count,735,count,-5,-16,2026-01-monthly-bulletin.pdf,770,872
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,floor,,,txn_count,737,count,7,-34,2026-01-monthly-bulletin.pdf,686,1117
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,apartment,,,txn_count,4926,count,-5,-31,2026-01-monthly-bulletin.pdf,5180,7142
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,villa,,,txn_count,1424,count,3,-36,2026-01-monthly-bulletin.pdf,1383,2227
+2026-01,2026-03-31,residential_breakdown,txn_count,residential,other,,,txn_count,457,count,-14,-10,2026-01-monthly-bulletin.pdf,530,510
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,land,,,txn_value,9171316389,SAR,-53,-50,2026-01-monthly-bulletin.pdf,19400132431,18237023103
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,duplex,,,txn_value,843972031,SAR,2,-27,2026-01-monthly-bulletin.pdf,827288446,1157098481
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,floor,,,txn_value,676495985,SAR,8,-33,2026-01-monthly-bulletin.pdf,626229230,1013050851
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,apartment,,,txn_value,3202796859,SAR,-5,-36,2026-01-monthly-bulletin.pdf,3365571524,5029979136
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,villa,,,txn_value,2835306187,SAR,38,-43,2026-01-monthly-bulletin.pdf,2052386018,4940540702
+2026-01,2026-03-31,residential_breakdown,txn_value,residential,other,,,txn_value,794492959,SAR,-64,-22,2026-01-monthly-bulletin.pdf,2215601927,1014733207
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,land,,,avg_area,561,m2,3,4,2026-01-monthly-bulletin.pdf,542,541
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,duplex,,,avg_area,301,m2,1,-8,2026-01-monthly-bulletin.pdf,296,326
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,floor,,,avg_area,201,m2,2,3,2026-01-monthly-bulletin.pdf,197,195
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,apartment,,,avg_area,163,m2,4,1,2026-01-monthly-bulletin.pdf,157,162
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,villa,,,avg_area,440,m2,4,9,2026-01-monthly-bulletin.pdf,425,405
+2026-01,2026-03-31,residential_breakdown,avg_area,residential,other,,,avg_area,330,m2,-5,-51,2026-01-monthly-bulletin.pdf,346,678
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,654179,SAR,-24,1,2026-01-monthly-bulletin.pdf,862005,647976
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1165981,SAR,8,-9,2026-01-monthly-bulletin.pdf,1078304,1287405
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,877629,SAR,-1,0,2026-01-monthly-bulletin.pdf,888056,878813
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,661496,SAR,2,-7,2026-01-monthly-bulletin.pdf,647183,713350
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1558847,SAR,4,-22,2026-01-monthly-bulletin.pdf,1498570,1987043
+2026-01,2026-03-31,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,881147,SAR,7,-49,2026-01-monthly-bulletin.pdf,824840,1712100
+2026-01,2026-03-31,rental,contract_count,residential,,,,contract_count,281042,count,-4,17,2026-01-monthly-bulletin.pdf,292466,239878
+2026-01,2026-03-31,rental,contract_count,non_residential,,,,contract_count,76528,count,9,23,2026-01-monthly-bulletin.pdf,70098,62439
+2026-01,2026-03-31,rental,transaction_count,residential,,,,transaction_count,313324,count,-2,4,2026-01-monthly-bulletin.pdf,319252,300971
+2026-01,2026-03-31,rental,transaction_count,non_residential,,,,transaction_count,107335,count,10,8,2026-01-monthly-bulletin.pdf,97338,99133
+2026-01,2026-03-31,rental,transaction_value,residential,,,,transaction_value,6301930858,SAR,-3,-3,2026-01-monthly-bulletin.pdf,6485308152,6495340669
+2026-01,2026-03-31,rental,transaction_value,non_residential,,,,transaction_value,5673828669,SAR,63,-17,2026-01-monthly-bulletin.pdf,3479953705,6865297000
+2026-01,2026-03-31,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,6006.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,5283.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3587.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1678.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1103.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,11691796055.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,8897365253.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,4108353256.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,1068105766.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,652150575.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,135556.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,112722.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,70631.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,25664.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,17761.0,count,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,5007110379.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,3351116395.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1639052020.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,634641344.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,345570570.0,SAR,,,2026-01-monthly-bulletin.pdf,,
+2026-01,2026-03-31,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,102.0,count,5,24,2026-01-monthly-bulletin.pdf,97.0,82.0
+2026-01,2026-03-31,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,15.0,count,25,-12,2026-01-monthly-bulletin.pdf,12.0,17.0
+2026-01,2026-03-31,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,3959.0,count,2,8,2026-01-monthly-bulletin.pdf,3894.0,3674.0
+2026-01,2026-03-31,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1711.0,count,4,9,2026-01-monthly-bulletin.pdf,1642.0,1574.0
+2026-01,2026-03-31,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,10.0,count,-9,233,2026-01-monthly-bulletin.pdf,11.0,3.0
+2026-01,2026-03-31,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,3.0,count,0,0,2026-01-monthly-bulletin.pdf,3.0,3.0
+2026-01,2026-03-31,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,51.0,count,-20,11,2026-01-monthly-bulletin.pdf,64.0,46.0
+2026-01,2026-03-31,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,262.0,count,-25,-20,2026-01-monthly-bulletin.pdf,347.0,327.0
+2026-01,2026-03-31,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,315.0,count,-6,-14,2026-01-monthly-bulletin.pdf,334.0,365.0
+2026-01,2026-03-31,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,236.0,count,20,48,2026-01-monthly-bulletin.pdf,196.0,160.0
+2026-01,2026-03-31,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,276.0,count,-5,3,2026-01-monthly-bulletin.pdf,291.0,267.0
+2026-01,2026-03-31,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1726.0,count,-2,8,2026-01-monthly-bulletin.pdf,1756.0,1602.0
+2026-01,2026-03-31,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,12245.0,count,-6,38,2026-01-monthly-bulletin.pdf,12993.0,8872.0
+2026-01,2026-03-31,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,6220.0,count,-8,30,2026-01-monthly-bulletin.pdf,6787.0,4795.0
+2026-01,2026-03-31,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,10708.0,count,-1,19,2026-01-monthly-bulletin.pdf,10819.0,8998.0
+2026-01,2026-03-31,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3334.0,count,6,41,2026-01-monthly-bulletin.pdf,3140.0,2366.0
+2026-01,2026-03-31,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9838.0,count,3,7,2026-01-monthly-bulletin.pdf,9570.0,9184.0
+2026-01,2026-03-31,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,463.0,count,15,9,2026-01-monthly-bulletin.pdf,403.0,511.0
+2026-01,2026-03-31,brokerage_contracts,other_contracts,individuals,,,,other_contracts,382.0,count,-14,-2,2026-01-monthly-bulletin.pdf,444.0,390.0
+2026-01,2026-03-31,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,752.0,count,9,14,2026-01-monthly-bulletin.pdf,690.0,659.0
+2026-01,2026-03-31,real_estate_ads,sale_ads,,,,,sale_ads,24172.0,count,-4,10,2026-01-monthly-bulletin.pdf,25223.0,21920.0
+2026-01,2026-03-31,real_estate_ads,rent_ads,,,,,rent_ads,20557.0,count,4,30,2026-01-monthly-bulletin.pdf,19861.0,15860.0
+2026-02,2026-02-28,sales,txn_count,residential,,,,txn_count,18347,count,-8,-45,2026-02-monthly-bulletin.pdf,20026,33557
+2026-02,2026-02-28,sales,txn_count,non_residential,,,,txn_count,2132,count,-9,-42,2026-02-monthly-bulletin.pdf,2346,3688
+2026-02,2026-02-28,sales,txn_value,residential,,,,txn_value,14649041984,SAR,-16,-56,2026-02-monthly-bulletin.pdf,17524380411,33221009611
+2026-02,2026-02-28,sales,txn_value,non_residential,,,,txn_value,9385400309,SAR,-14,-57,2026-02-monthly-bulletin.pdf,10964559946,21816275356
+2026-02,2026-02-28,sales,avg_area,residential,,,,avg_area,411,m2,-3,-4,2026-02-monthly-bulletin.pdf,423,427
+2026-02,2026-02-28,sales,avg_area,non_residential,,,,avg_area,42082,m2,63,65,2026-02-monthly-bulletin.pdf,25762,25436
+2026-02,2026-02-28,sales,avg_txn_value,residential,,,,avg_txn_value,759732,SAR,0,-3,2026-02-monthly-bulletin.pdf,758877,786878
+2026-02,2026-02-28,sales,avg_txn_value,non_residential,,,,avg_txn_value,2471395,SAR,-7,-17,2026-02-monthly-bulletin.pdf,2665798,2971332
+2026-02,2026-02-28,rental,contract_count,residential,,,,contract_count,266273,count,-5,37,2026-02-monthly-bulletin.pdf,281042,194848
+2026-02,2026-02-28,rental,contract_count,non_residential,,,,contract_count,65639,count,-14,28,2026-02-monthly-bulletin.pdf,76528,51243
+2026-02,2026-02-28,rental,transaction_count,residential,,,,transaction_count,338321,count,8,52,2026-02-monthly-bulletin.pdf,313324,222156
+2026-02,2026-02-28,rental,transaction_count,non_residential,,,,transaction_count,107361,count,0,43,2026-02-monthly-bulletin.pdf,107335,75271
+2026-02,2026-02-28,rental,transaction_value,residential,,,,transaction_value,7020477703,SAR,11,85,2026-02-monthly-bulletin.pdf,6301930858,3801405237
+2026-02,2026-02-28,rental,transaction_value,non_residential,,,,transaction_value,5810580533,SAR,2,75,2026-02-monthly-bulletin.pdf,5673828669,3319017286
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,land,,,txn_count,10574,count,-10,-50,2026-02-monthly-bulletin.pdf,11747,21210
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,duplex,,,txn_count,697,count,-5,-22,2026-02-monthly-bulletin.pdf,735,896
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,floor,,,txn_count,757,count,3,-28,2026-02-monthly-bulletin.pdf,737,1054
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,apartment,,,txn_count,4590,count,-7,-39,2026-02-monthly-bulletin.pdf,4926,7492
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,villa,,,txn_count,1275,count,-10,-45,2026-02-monthly-bulletin.pdf,1424,2321
+2026-02,2026-02-28,residential_breakdown,txn_count,residential,other,,,txn_count,454,count,-1,-22,2026-02-monthly-bulletin.pdf,457,584
+2026-02,2026-02-28,residential_breakdown,txn_value,residential,land,,,txn_value,7613922197,SAR,-17,-62,2026-02-monthly-bulletin.pdf,9171316389,20059822095
+2026-02,2026-02-28,residential_breakdown,txn_value,residential,floor,,,txn_value,637764162,SAR,-6,-36,2026-02-monthly-bulletin.pdf,676495985,997950128
+2026-02,2026-02-28,residential_breakdown,txn_value,residential,apartment,,,txn_value,3003454829,SAR,-6,-42,2026-02-monthly-bulletin.pdf,3202796859,5179780384
+2026-02,2026-02-28,residential_breakdown,txn_value,residential,villa,,,txn_value,1985169303,SAR,-30,-60,2026-02-monthly-bulletin.pdf,2835306187,4946389038
+2026-02,2026-02-28,residential_breakdown,txn_value,residential,other,,,txn_value,618874766,SAR,-22,-24,2026-02-monthly-bulletin.pdf,794492959,815184781
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,land,,,avg_area,544,m2,-3,-1,2026-02-monthly-bulletin.pdf,561,551
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,duplex,,,avg_area,305,m2,2,-3,2026-02-monthly-bulletin.pdf,301,315
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,floor,,,avg_area,203,m2,1,4,2026-02-monthly-bulletin.pdf,201,195
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,apartment,,,avg_area,164,m2,0,0,2026-02-monthly-bulletin.pdf,163,163
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,villa,,,avg_area,428,m2,-3,4,2026-02-monthly-bulletin.pdf,440,411
+2026-02,2026-02-28,residential_breakdown,avg_area,residential,other,,,avg_area,347,m2,5,-38,2026-02-monthly-bulletin.pdf,330,558
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,653213,SAR,0,2,2026-02-monthly-bulletin.pdf,654179,641123
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1143870,SAR,-2,-15,2026-02-monthly-bulletin.pdf,1165981,1342767
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,850722,SAR,-3,1,2026-02-monthly-bulletin.pdf,877629,840134
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,655481,SAR,-1,-5,2026-02-monthly-bulletin.pdf,661496,689835
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1538927,SAR,-1,-22,2026-02-monthly-bulletin.pdf,1558847,1971651
+2026-02,2026-02-28,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,1147241,SAR,30,-7,2026-02-monthly-bulletin.pdf,881147,1227659
+2026-02,2026-02-28,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,5388.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,4788.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3087.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1657.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1072.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,11186921824.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,5655874544.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,3562632985.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,952835989.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,564440263.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,145037.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,113036.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,73486.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,24872.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,20680.0,count,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,5398334132.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,3288018122.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1781067188.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,759806356.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,407039817.0,SAR,,,2026-02-monthly-bulletin.pdf,,
+2026-02,2026-02-28,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,71.0,count,-30,13,2026-02-monthly-bulletin.pdf,102.0,63.0
+2026-02,2026-02-28,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,15.0,count,0,88,2026-02-monthly-bulletin.pdf,15.0,8.0
+2026-02,2026-02-28,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,3497.0,count,-12,3,2026-02-monthly-bulletin.pdf,3959.0,3393.0
+2026-02,2026-02-28,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1579.0,count,-8,-1,2026-02-monthly-bulletin.pdf,1711.0,1598.0
+2026-02,2026-02-28,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,11.0,count,10,22,2026-02-monthly-bulletin.pdf,10.0,9.0
+2026-02,2026-02-28,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,2.0,count,-33,100,2026-02-monthly-bulletin.pdf,3.0,1.0
+2026-02,2026-02-28,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,40.0,count,-22,-49,2026-02-monthly-bulletin.pdf,51.0,78.0
+2026-02,2026-02-28,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,269.0,count,3,-11,2026-02-monthly-bulletin.pdf,262.0,301.0
+2026-02,2026-02-28,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,240.0,count,-24,-21,2026-02-monthly-bulletin.pdf,315.0,302.0
+2026-02,2026-02-28,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,216.0,count,-8,-8,2026-02-monthly-bulletin.pdf,236.0,236.0
+2026-02,2026-02-28,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,242.0,count,-12,-5,2026-02-monthly-bulletin.pdf,276.0,255.0
+2026-02,2026-02-28,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1665.0,count,-4,-7,2026-02-monthly-bulletin.pdf,1726.0,1787.0
+2026-02,2026-02-28,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,11541.0,count,-6,26,2026-02-monthly-bulletin.pdf,12245.0,9130.0
+2026-02,2026-02-28,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,5912.0,count,-5,22,2026-02-monthly-bulletin.pdf,6220.0,4860.0
+2026-02,2026-02-28,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,9516.0,count,-11,13,2026-02-monthly-bulletin.pdf,10708.0,8444.0
+2026-02,2026-02-28,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3134.0,count,-6,13,2026-02-monthly-bulletin.pdf,3334.0,2785.0
+2026-02,2026-02-28,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9193.0,count,-7,6,2026-02-monthly-bulletin.pdf,9838.0,8673.0
+2026-02,2026-02-28,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,231.0,count,-50,-46,2026-02-monthly-bulletin.pdf,463.0,429.0
+2026-02,2026-02-28,brokerage_contracts,other_contracts,individuals,,,,other_contracts,396.0,count,4,-3,2026-02-monthly-bulletin.pdf,382.0,410.0
+2026-02,2026-02-28,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,795.0,count,6,25,2026-02-monthly-bulletin.pdf,752.0,635.0
+2026-02,2026-02-28,real_estate_ads,sale_ads,,,,,sale_ads,22424.0,count,-7,15,2026-02-monthly-bulletin.pdf,24172.0,19480.0
+2026-02,2026-02-28,real_estate_ads,rent_ads,,,,,rent_ads,19348.0,count,-6,21,2026-02-monthly-bulletin.pdf,20557.0,15996.0
+2026-03,2026-04-16,sales,txn_count,residential,,,,txn_count,14222,count,-22,-52,2026-03-monthly-bulletin.pdf,18347,29489
+2026-03,2026-04-16,sales,txn_count,non_residential,,,,txn_count,1500,count,-30,-52,2026-03-monthly-bulletin.pdf,2132,3110
+2026-03,2026-04-16,sales,txn_value,residential,,,,txn_value,12032001214,SAR,-18,-67,2026-03-monthly-bulletin.pdf,14649041984,36998949174
+2026-03,2026-04-16,sales,txn_value,non_residential,,,,txn_value,7344728375,SAR,-22,-60,2026-03-monthly-bulletin.pdf,9385400309,18175717221
+2026-03,2026-04-16,sales,avg_area,residential,,,,avg_area,408,m2,-1,-5,2026-03-monthly-bulletin.pdf,411,432
+2026-03,2026-04-16,sales,avg_area,non_residential,,,,avg_area,27219,m2,-35,2,2026-03-monthly-bulletin.pdf,42082,26758
+2026-03,2026-04-16,sales,avg_txn_value,residential,,,,avg_txn_value,741183,SAR,-2,-5,2026-03-monthly-bulletin.pdf,759732,781652
+2026-03,2026-04-16,sales,avg_txn_value,non_residential,,,,avg_txn_value,2616062,SAR,6,2,2026-03-monthly-bulletin.pdf,2471395,2570063
+2026-03,2026-04-16,rental,contract_count,residential,,,,contract_count,181951,count,-32,1,2026-03-monthly-bulletin.pdf,266273,180831
+2026-03,2026-04-16,rental,contract_count,non_residential,,,,contract_count,46737,count,-29,-2,2026-03-monthly-bulletin.pdf,65639,47469
+2026-03,2026-04-16,rental,transaction_count,residential,,,,transaction_count,205466,count,-39,-2,2026-03-monthly-bulletin.pdf,338321,208752
+2026-03,2026-04-16,rental,transaction_count,non_residential,,,,transaction_count,69320,count,-35,-3,2026-03-monthly-bulletin.pdf,107361,71155
+2026-03,2026-04-16,rental,transaction_value,residential,,,,transaction_value,4059120740,SAR,-42,7,2026-03-monthly-bulletin.pdf,7020477703,3796822863
+2026-03,2026-04-16,rental,transaction_value,non_residential,,,,transaction_value,3600262979,SAR,-38,6,2026-03-monthly-bulletin.pdf,5810580533,3399494193
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,land,,,txn_count,7720,count,-27,-59,2026-03-monthly-bulletin.pdf,10574,19008
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,duplex,,,txn_count,641,count,-8,-19,2026-03-monthly-bulletin.pdf,697,791
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,floor,,,txn_count,707,count,-7,-23,2026-03-monthly-bulletin.pdf,757,921
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,apartment,,,txn_count,3529,count,-23,-43,2026-03-monthly-bulletin.pdf,4590,6234
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,villa,,,txn_count,1277,count,0,-36,2026-03-monthly-bulletin.pdf,1275,1995
+2026-03,2026-04-16,residential_breakdown,txn_count,residential,other,,,txn_count,348,count,-23,-36,2026-03-monthly-bulletin.pdf,454,540
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,land,,,txn_value,5867170725,SAR,-23,-76,2026-03-monthly-bulletin.pdf,7613922197,24297748316
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,duplex,,,txn_value,729719384,SAR,-8,-28,2026-03-monthly-bulletin.pdf,789856726,1014631381
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,floor,,,txn_value,672003741,SAR,5,-22,2026-03-monthly-bulletin.pdf,637764162,862979807
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,apartment,,,txn_value,2372674356,SAR,-21,-48,2026-03-monthly-bulletin.pdf,3003454829,4530199037
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,villa,,,txn_value,1937149986,SAR,-2,-61,2026-03-monthly-bulletin.pdf,1985169303,4919135134
+2026-03,2026-04-16,residential_breakdown,txn_value,residential,other,,,txn_value,453283022,SAR,-27,-67,2026-03-monthly-bulletin.pdf,618874766,1374255499
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,land,,,avg_area,554,m2,2,3,2026-03-monthly-bulletin.pdf,544,538
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,duplex,,,avg_area,298,m2,-2,-6,2026-03-monthly-bulletin.pdf,305,319
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,floor,,,avg_area,199,m2,-2,0,2026-03-monthly-bulletin.pdf,203,198
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,apartment,,,avg_area,163,m2,0,0,2026-03-monthly-bulletin.pdf,164,164
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,villa,,,avg_area,423,m2,-1,3,2026-03-monthly-bulletin.pdf,428,410
+2026-03,2026-04-16,residential_breakdown,avg_area,residential,other,,,avg_area,304,m2,-12,-64,2026-03-monthly-bulletin.pdf,347,837
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,579076,SAR,-11,-5,2026-03-monthly-bulletin.pdf,653213,609146
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1182544,SAR,3,-5,2026-03-monthly-bulletin.pdf,1143870,1244177
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,902015,SAR,6,2,2026-03-monthly-bulletin.pdf,850722,880599
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,676705,SAR,3,-6,2026-03-monthly-bulletin.pdf,655481,720954
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1453207,SAR,-6,-29,2026-03-monthly-bulletin.pdf,1538927,2037936
+2026-03,2026-04-16,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,844698,SAR,-26,-46,2026-03-monthly-bulletin.pdf,1147241,1574064
+2026-03,2026-04-16,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,4773.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,3143.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,2504.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1278.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,747.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,9380479789.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,4971480948.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,2362825760.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,851851947.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,414300845.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,88397.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,66572.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,47399.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,14746.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,12549.0,count,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,3210636790.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,1966871559.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1082247137.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,381753872.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,231056669.0,SAR,,,2026-03-monthly-bulletin.pdf,,
+2026-03,2026-04-16,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,71.0,count,0,6,2026-03-monthly-bulletin.pdf,71.0,67.0
+2026-03,2026-04-16,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,11.0,count,-27,-31,2026-03-monthly-bulletin.pdf,15.0,16.0
+2026-03,2026-04-16,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,2989.0,count,-15,-7,2026-03-monthly-bulletin.pdf,3497.0,3198.0
+2026-03,2026-04-16,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1235.0,count,-22,-4,2026-03-monthly-bulletin.pdf,1579.0,1289.0
+2026-03,2026-04-16,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,8.0,count,-27,14,2026-03-monthly-bulletin.pdf,11.0,7.0
+2026-03,2026-04-16,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,0.0,count,-100,-100,2026-03-monthly-bulletin.pdf,2.0,2.0
+2026-03,2026-04-16,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,34.0,count,-15,-44,2026-03-monthly-bulletin.pdf,40.0,61.0
+2026-03,2026-04-16,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,160.0,count,-41,-23,2026-03-monthly-bulletin.pdf,269.0,207.0
+2026-03,2026-04-16,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,137.0,count,-43,-41,2026-03-monthly-bulletin.pdf,240.0,234.0
+2026-03,2026-04-16,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,140.0,count,-35,-41,2026-03-monthly-bulletin.pdf,216.0,236.0
+2026-03,2026-04-16,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,179.0,count,-26,-31,2026-03-monthly-bulletin.pdf,242.0,261.0
+2026-03,2026-04-16,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1005.0,count,-40,-31,2026-03-monthly-bulletin.pdf,1665.0,1460.0
+2026-03,2026-04-16,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,7747.0,count,-33,-13,2026-03-monthly-bulletin.pdf,11541.0,8870.0
+2026-03,2026-04-16,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,3735.0,count,-37,-7,2026-03-monthly-bulletin.pdf,5912.0,4011.0
+2026-03,2026-04-16,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,5498.0,count,-42,-19,2026-03-monthly-bulletin.pdf,9516.0,6756.0
+2026-03,2026-04-16,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,2520.0,count,-20,-3,2026-03-monthly-bulletin.pdf,3134.0,2597.0
+2026-03,2026-04-16,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,6829.0,count,-26,-8,2026-03-monthly-bulletin.pdf,9193.0,7446.0
+2026-03,2026-04-16,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,167.0,count,-28,-57,2026-03-monthly-bulletin.pdf,231.0,390.0
+2026-03,2026-04-16,brokerage_contracts,other_contracts,individuals,,,,other_contracts,347.0,count,-12,-5,2026-03-monthly-bulletin.pdf,396.0,367.0
+2026-03,2026-04-16,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,638.0,count,-20,11,2026-03-monthly-bulletin.pdf,795.0,574.0
+2026-03,2026-04-16,real_estate_ads,sale_ads,,,,,sale_ads,12152.0,count,-46,-24,2026-03-monthly-bulletin.pdf,22424.0,15885.0
+2026-03,2026-04-16,real_estate_ads,rent_ads,,,,,rent_ads,14075.0,count,-27,-13,2026-03-monthly-bulletin.pdf,19348.0,16190.0
+2026-04,2026-11-26,sales,txn_count,residential,,,,txn_count,21597,count,52,3,2026-04-monthly-bulletin.pdf,14222,21022
+2026-04,2026-11-26,sales,txn_count,non_residential,,,,txn_count,2539,count,69,11,2026-04-monthly-bulletin.pdf,1500,2297
+2026-04,2026-11-26,sales,txn_value,residential,,,,txn_value,18068902132,SAR,50,-3,2026-04-monthly-bulletin.pdf,12032001214,18717235010
+2026-04,2026-11-26,sales,txn_value,non_residential,,,,txn_value,11242379296,SAR,53,2,2026-04-monthly-bulletin.pdf,7344728375,10982161613
+2026-04,2026-11-26,sales,avg_area,residential,,,,avg_area,401,m2,-2,-8,2026-04-monthly-bulletin.pdf,408,438
+2026-04,2026-11-26,sales,avg_area,non_residential,,,,avg_area,29661,m2,9,9,2026-04-monthly-bulletin.pdf,27219,27152
+2026-04,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,756468,SAR,2,-3,2026-04-monthly-bulletin.pdf,741183,781614
+2026-04,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,2272301,SAR,-13,-20,2026-04-monthly-bulletin.pdf,2616062,2845845
+2026-04,2026-11-26,rental,contract_count,residential,,,,contract_count,224449,count,23,29,2026-04-monthly-bulletin.pdf,181951,174079
+2026-04,2026-11-26,rental,contract_count,non_residential,,,,contract_count,61384,count,31,58,2026-04-monthly-bulletin.pdf,46737,38757
+2026-04,2026-11-26,rental,transaction_count,residential,,,,transaction_count,252800,count,23,30,2026-04-monthly-bulletin.pdf,205466,194400
+2026-04,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,93373,count,35,67,2026-04-monthly-bulletin.pdf,69320,55934
+2026-04,2026-11-26,rental,transaction_value,residential,,,,transaction_value,2785784163,SAR,-31,-16,2026-04-monthly-bulletin.pdf,4059120740,3314774361
+2026-04,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,4757686455,SAR,32,124,2026-04-monthly-bulletin.pdf,3600262979,2120195322
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,11608,count,50,-12,2026-04-monthly-bulletin.pdf,7720,13220
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,811,count,27,39,2026-04-monthly-bulletin.pdf,641,582
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,891,count,26,31,2026-04-monthly-bulletin.pdf,707,682
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,5261,count,49,8,2026-04-monthly-bulletin.pdf,3529,4892
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,2377,count,86,87,2026-04-monthly-bulletin.pdf,1277,1272
+2026-04,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,649,count,86,74,2026-04-monthly-bulletin.pdf,348,374
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,8996053681,SAR,53,-8,2026-04-monthly-bulletin.pdf,5867170725,9788095112
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,932354550,SAR,28,19,2026-04-monthly-bulletin.pdf,729719384,784608685
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,782733456,SAR,16,25,2026-04-monthly-bulletin.pdf,672003741,624568095
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,3435537927,SAR,45,-4,2026-04-monthly-bulletin.pdf,2372674356,3596521450
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,3257842399,SAR,68,11,2026-04-monthly-bulletin.pdf,1937149986,2922482893
+2026-04,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,664380118,SAR,47,-34,2026-04-monthly-bulletin.pdf,453283022,1000958776
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,536,m2,-3,-4,2026-04-monthly-bulletin.pdf,554,558
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,306,m2,3,-6,2026-04-monthly-bulletin.pdf,298,326
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,200,m2,1,1,2026-04-monthly-bulletin.pdf,199,198
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,161,m2,-1,-1,2026-04-monthly-bulletin.pdf,163,163
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,441,m2,4,4,2026-04-monthly-bulletin.pdf,423,423
+2026-04,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,279,m2,-8,-64,2026-04-monthly-bulletin.pdf,304,769
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,598975,SAR,3,-5,2026-04-monthly-bulletin.pdf,579076,629224
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1148275,SAR,-3,-14,2026-04-monthly-bulletin.pdf,1182544,1342216
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,908648,SAR,1,7,2026-04-monthly-bulletin.pdf,902015,852252
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,665664,SAR,-2,-6,2026-04-monthly-bulletin.pdf,676705,707380
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1401510,SAR,-4,-30,2026-04-monthly-bulletin.pdf,1453207,1997078
+2026-04,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,872265,SAR,3,-37,2026-04-monthly-bulletin.pdf,844698,1393726
+2026-04,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,7238.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,5130.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3754.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1922.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_count,,,منطقة عسير,,region_txn_count,1178.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,11847396722.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,8533920916.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,4584382507.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,1394963924.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_sales,region_txn_value,,,منطقة عسير,,region_txn_value,696507259.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,105296.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,94673.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,54914.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,19336.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,15851.0,count,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,3017314757.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2030405107.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1111822306.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,366072390.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,256109063.0,SAR,,,2026-04-monthly-bulletin.pdf,,
+2026-04,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,118.0,count,66,13,2026-04-monthly-bulletin.pdf,71.0,104.0
+2026-04,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,24.0,count,118,33,2026-04-monthly-bulletin.pdf,11.0,18.0
+2026-04,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,4372.0,count,46,12,2026-04-monthly-bulletin.pdf,2989.0,3894.0
+2026-04,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1568.0,count,27,44,2026-04-monthly-bulletin.pdf,1235.0,1089.0
+2026-04,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,7.0,count,-13,75,2026-04-monthly-bulletin.pdf,8.0,4.0
+2026-04,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,56.0,count,65,37,2026-04-monthly-bulletin.pdf,34.0,41.0
+2026-04,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,316.0,count,98,-6,2026-04-monthly-bulletin.pdf,160.0,335.0
+2026-04,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,353.0,count,158,18,2026-04-monthly-bulletin.pdf,137.0,298.0
+2026-04,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,247.0,count,76,30,2026-04-monthly-bulletin.pdf,140.0,190.0
+2026-04,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,283.0,count,58,-12,2026-04-monthly-bulletin.pdf,179.0,320.0
+2026-04,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1818.0,count,81,-7,2026-04-monthly-bulletin.pdf,1005.0,1960.0
+2026-04,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,11290.0,count,46,0,2026-04-monthly-bulletin.pdf,7747.0,11236.0
+2026-04,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,6804.0,count,82,25,2026-04-monthly-bulletin.pdf,3735.0,5453.0
+2026-04,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,10673.0,count,94,11,2026-04-monthly-bulletin.pdf,5498.0,9649.0
+2026-04,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3690.0,count,46,25,2026-04-monthly-bulletin.pdf,2520.0,2951.0
+2026-04,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,10478.0,count,53,15,2026-04-monthly-bulletin.pdf,6829.0,9099.0
+2026-04,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,368.0,count,120,29,2026-04-monthly-bulletin.pdf,167.0,285.0
+2026-04,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,492.0,count,42,48,2026-04-monthly-bulletin.pdf,347.0,333.0
+2026-04,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,989.0,count,55,101,2026-04-monthly-bulletin.pdf,638.0,493.0
+2026-04,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,20424.0,count,68,1,2026-04-monthly-bulletin.pdf,12152.0,20298.0
+2026-04,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,19550.0,count,39,7,2026-04-monthly-bulletin.pdf,14075.0,18333.0
+2026-05,2026-11-26,sales,txn_count,residential,,,,txn_count,17006,count,-21,-34,2026-05-monthly-bulletin.pdf,21597,25630
+2026-05,2026-11-26,sales,txn_count,non_residential,,,,txn_count,1938,count,-24,-30,2026-05-monthly-bulletin.pdf,2539,2787
+2026-05,2026-11-26,sales,txn_value,residential,,,,txn_value,14139445707,SAR,-22,-63,2026-05-monthly-bulletin.pdf,18068902132,38688813714
+2026-05,2026-11-26,sales,txn_value,non_residential,,,,txn_value,8474453421,SAR,-25,-85,2026-05-monthly-bulletin.pdf,11242379296,57802324119
+2026-05,2026-11-26,sales,avg_area,residential,,,,avg_area,413,m2,3,1,2026-05-monthly-bulletin.pdf,401,409
+2026-05,2026-11-26,sales,avg_area,non_residential,,,,avg_area,26601,m2,-10,10,2026-05-monthly-bulletin.pdf,29661,24195
+2026-05,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,716470,SAR,-5,-8,2026-05-monthly-bulletin.pdf,756468,780597
+2026-05,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,2114719,SAR,-7,-11,2026-05-monthly-bulletin.pdf,2272301,2374626
+2026-05,2026-11-26,rental,contract_count,residential,,,,contract_count,238576,count,6,11,2026-05-monthly-bulletin.pdf,224449,214359
+2026-05,2026-11-26,rental,contract_count,non_residential,,,,contract_count,60883,count,-1,8,2026-05-monthly-bulletin.pdf,61384,56600
+2026-05,2026-11-26,rental,transaction_count,residential,,,,transaction_count,265768,count,5,9,2026-05-monthly-bulletin.pdf,252800,243838
+2026-05,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,86111,count,-8,8,2026-05-monthly-bulletin.pdf,93373,79891
+2026-05,2026-11-26,rental,transaction_value,residential,,,,transaction_value,2764799979,SAR,-1,-19,2026-05-monthly-bulletin.pdf,2785784163,3396900144
+2026-05,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,4660463214,SAR,-2,68,2026-05-monthly-bulletin.pdf,4757686455,2775408090
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,9720,count,-16,-34,2026-05-monthly-bulletin.pdf,11608,14831
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,653,count,-19,-24,2026-05-monthly-bulletin.pdf,811,862
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,672,count,-25,-9,2026-05-monthly-bulletin.pdf,891,739
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,3864,count,-27,-43,2026-05-monthly-bulletin.pdf,5261,6748
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,1593,count,-33,-19,2026-05-monthly-bulletin.pdf,2377,1956
+2026-05,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,504,count,-22,2,2026-05-monthly-bulletin.pdf,649,494
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,7472730663,SAR,-17,-36,2026-05-monthly-bulletin.pdf,8996053681,11632437621
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,717778424,SAR,-23,-27,2026-05-monthly-bulletin.pdf,932354550,985389130
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,602505498,SAR,-23,-9,2026-05-monthly-bulletin.pdf,782733456,664858802
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,2699807829,SAR,-21,-45,2026-05-monthly-bulletin.pdf,3435537927,4871205143
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,2104792208,SAR,-35,-76,2026-05-monthly-bulletin.pdf,3257842399,8826289274
+2026-05,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,541831085,SAR,-18,-95,2026-05-monthly-bulletin.pdf,664380118,11708633746
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,540,m2,1,-1,2026-05-monthly-bulletin.pdf,536,545
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,294,m2,-4,-5,2026-05-monthly-bulletin.pdf,306,311
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,201,m2,0,0,2026-05-monthly-bulletin.pdf,200,202
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,157,m2,-3,-3,2026-05-monthly-bulletin.pdf,161,162
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,445,m2,1,11,2026-05-monthly-bulletin.pdf,441,401
+2026-05,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,348,m2,25,-12,2026-05-monthly-bulletin.pdf,279,397
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,573555,SAR,-4,-10,2026-05-monthly-bulletin.pdf,598975,635436
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1108927,SAR,-3,-3,2026-05-monthly-bulletin.pdf,1148275,1144585
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,914319,SAR,1,8,2026-05-monthly-bulletin.pdf,908648,850375
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,658124,SAR,-1,-9,2026-05-monthly-bulletin.pdf,665664,719764
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1353096,SAR,-3,-24,2026-05-monthly-bulletin.pdf,1401510,1785647
+2026-05,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,795222,SAR,-9,-10,2026-05-monthly-bulletin.pdf,872265,886114
+2026-05,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,5377.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,3959.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3061.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1659.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,972.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,11001117590.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,4897741892.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,3381722740.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,877316568.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_sales,region_txn_value,,,منطقة عسير,,region_txn_value,583639024.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,118559.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,91285.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,59495.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,21036.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,17620.0,count,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,2511186651.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,1458504134.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,977648226.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,287434778.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,190874066.0,SAR,,,2026-05-monthly-bulletin.pdf,,
+2026-05,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,139.0,count,18,28,2026-05-monthly-bulletin.pdf,118.0,109.0
+2026-05,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,21.0,count,-13,11,2026-05-monthly-bulletin.pdf,24.0,19.0
+2026-05,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,5237.0,count,20,23,2026-05-monthly-bulletin.pdf,4372.0,4253.0
+2026-05,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1605.0,count,2,7,2026-05-monthly-bulletin.pdf,1568.0,1500.0
+2026-05,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,9.0,count,29,-72,2026-05-monthly-bulletin.pdf,7.0,32.0
+2026-05,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,59.0,count,5,0,2026-05-monthly-bulletin.pdf,56.0,59.0
+2026-05,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,376.0,count,19,12,2026-05-monthly-bulletin.pdf,316.0,335.0
+2026-05,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,383.0,count,8,29,2026-05-monthly-bulletin.pdf,353.0,298.0
+2026-05,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,222.0,count,-10,17,2026-05-monthly-bulletin.pdf,247.0,190.0
+2026-05,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,252.0,count,-11,-21,2026-05-monthly-bulletin.pdf,283.0,320.0
+2026-05,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1698.0,count,-7,-13,2026-05-monthly-bulletin.pdf,1818.0,1960.0
+2026-05,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,11882.0,count,5,6,2026-05-monthly-bulletin.pdf,11290.0,11236.0
+2026-05,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,7197.0,count,6,32,2026-05-monthly-bulletin.pdf,6804.0,5453.0
+2026-05,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,10175.0,count,-5,5,2026-05-monthly-bulletin.pdf,10673.0,9649.0
+2026-05,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3443.0,count,-7,17,2026-05-monthly-bulletin.pdf,3690.0,2951.0
+2026-05,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9550.0,count,-9,5,2026-05-monthly-bulletin.pdf,10478.0,9099.0
+2026-05,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,235.0,count,-36,-18,2026-05-monthly-bulletin.pdf,368.0,285.0
+2026-05,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,467.0,count,-5,40,2026-05-monthly-bulletin.pdf,492.0,333.0
+2026-05,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,844.0,count,-15,71,2026-05-monthly-bulletin.pdf,989.0,493.0
+2026-05,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,19973.0,count,-2,-24,2026-05-monthly-bulletin.pdf,20424.0,26127.0
+2026-05,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,17230.0,count,-12,-17,2026-05-monthly-bulletin.pdf,19550.0,20849.0
+2026-06,2026-11-26,sales,txn_count,residential,,,,txn_count,19844,count,17,18,2026-06-monthly-bulletin.pdf,17006,16866
+2026-06,2026-11-26,sales,txn_count,non_residential,,,,txn_count,2130,count,10,21,2026-06-monthly-bulletin.pdf,1938,1766
+2026-06,2026-11-26,sales,txn_value,residential,,,,txn_value,15017446323,SAR,6,0,2026-06-monthly-bulletin.pdf,14139445707,15023188118
+2026-06,2026-11-26,sales,txn_value,non_residential,,,,txn_value,8650376567,SAR,2,24,2026-06-monthly-bulletin.pdf,8474453421,6974618764
+2026-06,2026-11-26,sales,avg_area,residential,,,,avg_area,412,m2,0,1,2026-06-monthly-bulletin.pdf,413,409
+2026-06,2026-11-26,sales,avg_area,non_residential,,,,avg_area,31119,m2,17,-13,2026-06-monthly-bulletin.pdf,26601,35671
+2026-06,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,706282,SAR,-1,-7,2026-06-monthly-bulletin.pdf,716470,762779
+2026-06,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,1886031,SAR,-11,-19,2026-06-monthly-bulletin.pdf,2114719,2316301
+2026-06,2026-11-26,rental,contract_count,residential,,,,contract_count,260103.0,count,10,42,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,238576,183964
+2026-06,2026-11-26,rental,contract_count,non_residential,,,,contract_count,68244.0,count,13,75,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,60883,39522
+2026-06,2026-11-26,rental,transaction_count,residential,,,,transaction_count,289832.0,count,10,38,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,265768,211588
+2026-06,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,96917.0,count,14,72,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,86111,57024
+2026-06,2026-11-26,rental,transaction_value,residential,,,,transaction_value,5067421878.0,SAR,4,-22,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,2764799979,3680591018
+2026-06,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,5954618560.0,SAR,28,150,2026-06-monthly-bulletin.pdf; value revised by 2026-07-monthly-bulletin.pdf,4660463214,2384820727
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,11175,count,15,16,2026-06-monthly-bulletin.pdf,9720,9674
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,719,count,10,23,2026-06-monthly-bulletin.pdf,653,585
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,772,count,15,52,2026-06-monthly-bulletin.pdf,672,508
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,4499,count,16,-1,2026-06-monthly-bulletin.pdf,3864,4540
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,1793,count,13,37,2026-06-monthly-bulletin.pdf,1593,1307
+2026-06,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,886,count,76,252,2026-06-monthly-bulletin.pdf,504,252
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,7291876818,SAR,-2,4,2026-06-monthly-bulletin.pdf,7472730663,6981060040
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,804878674,SAR,12,17,2026-06-monthly-bulletin.pdf,717778424,686491938
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,663705392,SAR,10,46,2026-06-monthly-bulletin.pdf,602505498,453323024
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,2815157594,SAR,4,-12,2026-06-monthly-bulletin.pdf,2699807829,3206477332
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,2283307923,SAR,8,-3,2026-06-monthly-bulletin.pdf,2104792208,2352619996
+2026-06,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,1158519923,SAR,114,-14,2026-06-monthly-bulletin.pdf,541831085,1343215789
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,537,m2,0,-1,2026-06-monthly-bulletin.pdf,540,544
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,300,m2,2,-4,2026-06-monthly-bulletin.pdf,294,312
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,209,m2,4,3,2026-06-monthly-bulletin.pdf,201,203
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,162,m2,4,-1,2026-06-monthly-bulletin.pdf,157,164
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,458,m2,3,11,2026-06-monthly-bulletin.pdf,445,413
+2026-06,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,255,m2,-27,-36,2026-06-monthly-bulletin.pdf,348,397
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,585020,SAR,2,-5,2026-06-monthly-bulletin.pdf,573555,616746
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1117150,SAR,1,-4,2026-06-monthly-bulletin.pdf,1108927,1159185
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,876952,SAR,-4,4,2026-06-monthly-bulletin.pdf,914319,845881
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,639823,SAR,-3,-10,2026-06-monthly-bulletin.pdf,658124,711254
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1303156,SAR,-4,-22,2026-06-monthly-bulletin.pdf,1353096,1675452
+2026-06,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,727732,SAR,-8,-34,2026-06-monthly-bulletin.pdf,795222,1100842
+2026-06,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,5437.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,4870.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3504.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1829.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_count,,,منطقة عسير,,region_txn_count,1389.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,8039372013.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,6450326794.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,3201370441.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_value,,,منطقة عسير,,region_txn_value,2752359048.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,1117374575.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,127804.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,104767.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,61397.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,24309.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,17595.0,count,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,3793740519.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2511687370.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1101881802.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,496017917.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,242749071.0,SAR,,,2026-06-monthly-bulletin.pdf,,
+2026-06,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,167.0,count,20,45,2026-06-monthly-bulletin.pdf,139.0,115.0
+2026-06,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,24.0,count,14,33,2026-06-monthly-bulletin.pdf,21.0,18.0
+2026-06,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,5533.0,count,6,55,2026-06-monthly-bulletin.pdf,5237.0,3569.0
+2026-06,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,2084.0,count,30,41,2026-06-monthly-bulletin.pdf,1605.0,1479.0
+2026-06,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,10.0,count,11,-38,2026-06-monthly-bulletin.pdf,9.0,16.0
+2026-06,2026-11-26,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,1.0,count,-80,-86,2026-06-monthly-bulletin.pdf,5.0,7.0
+2026-06,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,89.0,count,51,154,2026-06-monthly-bulletin.pdf,59.0,35.0
+2026-06,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,340.0,count,-10,30,2026-06-monthly-bulletin.pdf,376.0,262.0
+2026-06,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,319.0,count,-17,7,2026-06-monthly-bulletin.pdf,383.0,299.0
+2026-06,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,274.0,count,23,11,2026-06-monthly-bulletin.pdf,222.0,246.0
+2026-06,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,303.0,count,20,-3,2026-06-monthly-bulletin.pdf,252.0,311.0
+2026-06,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1885.0,count,11,16,2026-06-monthly-bulletin.pdf,1698.0,1622.0
+2026-06,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,10256.0,count,-14,3,2026-06-monthly-bulletin.pdf,11882.0,9922.0
+2026-06,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,6386.0,count,-11,46,2026-06-monthly-bulletin.pdf,7197.0,4383.0
+2026-06,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,8956.0,count,-12,21,2026-06-monthly-bulletin.pdf,10175.0,7402.0
+2026-06,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3502.0,count,2,15,2026-06-monthly-bulletin.pdf,3443.0,3035.0
+2026-06,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9327.0,count,-2,12,2026-06-monthly-bulletin.pdf,9550.0,8314.0
+2026-06,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,331.0,count,41,26,2026-06-monthly-bulletin.pdf,235.0,262.0
+2026-06,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,313.0,count,-33,9,2026-06-monthly-bulletin.pdf,467.0,288.0
+2026-06,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,758.0,count,-10,40,2026-06-monthly-bulletin.pdf,844.0,541.0
+2026-06,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,21567.0,count,8,30,2026-06-monthly-bulletin.pdf,19973.0,16547.0
+2026-06,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,20648.0,count,20,22,2026-06-monthly-bulletin.pdf,17230.0,16895.0
+2026-07,2026-11-26,sales,txn_count,residential,,,,txn_count,22837,count,15,-13,2026-07-monthly-bulletin.pdf,19844,26340
+2026-07,2026-11-26,sales,txn_count,non_residential,,,,txn_count,2314,count,9,-27,2026-07-monthly-bulletin.pdf,2130,3154
+2026-07,2026-11-26,sales,txn_value,residential,,,,txn_value,19816963078,SAR,32,-43,2026-07-monthly-bulletin.pdf,15017446324,35042849929
+2026-07,2026-11-26,sales,txn_value,non_residential,,,,txn_value,15718425814,SAR,82,-7,2026-07-monthly-bulletin.pdf,8650376567,16884735202
+2026-07,2026-11-26,sales,avg_area,residential,,,,avg_area,419,m2,2,-1,2026-07-monthly-bulletin.pdf,412,422
+2026-07,2026-11-26,sales,avg_area,non_residential,,,,avg_area,31995,m2,3,7,2026-07-monthly-bulletin.pdf,31119,30021
+2026-07,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,715004,SAR,1,-2,2026-07-monthly-bulletin.pdf,706282,728528
+2026-07,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,2030626,SAR,8,-31,2026-07-monthly-bulletin.pdf,1886031,2963337
+2026-07,2026-11-26,rental,contract_count,residential,,,,contract_count,284044,count,9,27,2026-07-monthly-bulletin.pdf,260103,223780
+2026-07,2026-11-26,rental,contract_count,non_residential,,,,contract_count,71906,count,5,33,2026-07-monthly-bulletin.pdf,68244,54069
+2026-07,2026-11-26,rental,transaction_count,residential,,,,transaction_count,315853,count,9,25,2026-07-monthly-bulletin.pdf,289832,252059
+2026-07,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,102069,count,5,29,2026-07-monthly-bulletin.pdf,96917,79110
+2026-07,2026-11-26,rental,transaction_value,residential,,,,transaction_value,5588078181,SAR,10,28,2026-07-monthly-bulletin.pdf,5067421878,4370458640
+2026-07,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,5012487701,SAR,-16,21,2026-07-monthly-bulletin.pdf,5954618560,4132663030
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,12234,count,9,-20,2026-07-monthly-bulletin.pdf,11175,15279
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,818,count,14,-1,2026-07-monthly-bulletin.pdf,719,830
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,981,count,27,41,2026-07-monthly-bulletin.pdf,772,696
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,5324,count,18,-10,2026-07-monthly-bulletin.pdf,4499,5890
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,2382,count,33,24,2026-07-monthly-bulletin.pdf,1793,1916
+2026-07,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,1098,count,24,-36,2026-07-monthly-bulletin.pdf,886,1729
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,9820170386,SAR,35,-15,2026-07-monthly-bulletin.pdf,7291876818,11575823341
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,984439477,SAR,22,-10,2026-07-monthly-bulletin.pdf,804878674,1091962257
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,873036106,SAR,32,39,2026-07-monthly-bulletin.pdf,663705392,628088313
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,3403753988,SAR,21,-13,2026-07-monthly-bulletin.pdf,2815157594,3906545033
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,3524644254,SAR,54,-3,2026-07-monthly-bulletin.pdf,2283307923,3627653702
+2026-07,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,1210918867,SAR,5,-91,2026-07-monthly-bulletin.pdf,1158519923,14212777283
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,558,m2,4,2,2026-07-monthly-bulletin.pdf,537,550
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,299,m2,0,-1,2026-07-monthly-bulletin.pdf,300,303
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,203,m2,-3,1,2026-07-monthly-bulletin.pdf,209,202
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,158,m2,-2,-4,2026-07-monthly-bulletin.pdf,162,165
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,454,m2,-1,10,2026-07-monthly-bulletin.pdf,458,411
+2026-07,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,232,m2,-9,-38,2026-07-monthly-bulletin.pdf,255,373
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,559697,SAR,-4,-7,2026-07-monthly-bulletin.pdf,585020,604161
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1178311,SAR,5,-12,2026-07-monthly-bulletin.pdf,1117150,1342508
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,847489,SAR,-3,-2,2026-07-monthly-bulletin.pdf,876952,865275
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,668118,SAR,4,0,2026-07-monthly-bulletin.pdf,639823,670990
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1369165,SAR,5,-20,2026-07-monthly-bulletin.pdf,1303156,1721807
+2026-07,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,815615,SAR,12,74,2026-07-monthly-bulletin.pdf,727732,468734
+2026-07,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,7670.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,5279.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3722.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1967.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1254.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,15677405049.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,10089121528.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,4128265391.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,2842829285.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,566894193.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,136054.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,112695.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,65918.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,26452.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,17872.0,count,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,4425392496.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2964301480.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1402574692.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,593041618.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,304264636.0,SAR,,,2026-07-monthly-bulletin.pdf,,
+2026-07,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,239.0,count,43,12,2026-07-monthly-bulletin.pdf,167.0,213.0
+2026-07,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,31.0,count,29,15,2026-07-monthly-bulletin.pdf,24.0,27.0
+2026-07,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,9130.0,count,65,52,2026-07-monthly-bulletin.pdf,5533.0,6000.0
+2026-07,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,3053.0,count,46,11,2026-07-monthly-bulletin.pdf,2084.0,2746.0
+2026-07,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,22.0,count,120,47,2026-07-monthly-bulletin.pdf,10.0,15.0
+2026-07,2026-11-26,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,3.0,count,200,50,2026-07-monthly-bulletin.pdf,1.0,2.0
+2026-07,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,110.0,count,24,47,2026-07-monthly-bulletin.pdf,89.0,75.0
+2026-07,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,339.0,count,0,22,2026-07-monthly-bulletin.pdf,340.0,279.0
+2026-07,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,327.0,count,3,32,2026-07-monthly-bulletin.pdf,319.0,247.0
+2026-07,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,237.0,count,-14,-7,2026-07-monthly-bulletin.pdf,274.0,254.0
+2026-07,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,288.0,count,-5,6,2026-07-monthly-bulletin.pdf,303.0,271.0
+2026-07,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1804.0,count,-4,-10,2026-07-monthly-bulletin.pdf,1885.0,2011.0
+2026-07,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,12819.0,count,25,20,2026-07-monthly-bulletin.pdf,10256.0,10663.0
+2026-07,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,6558.0,count,3,28,2026-07-monthly-bulletin.pdf,6386.0,5140.0
+2026-07,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,8844.0,count,-1,3,2026-07-monthly-bulletin.pdf,8956.0,8611.0
+2026-07,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3428.0,count,-2,4,2026-07-monthly-bulletin.pdf,3502.0,3292.0
+2026-07,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9311.0,count,0,7,2026-07-monthly-bulletin.pdf,9327.0,8729.0
+2026-07,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,254.0,count,-23,8,2026-07-monthly-bulletin.pdf,331.0,236.0
+2026-07,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,314.0,count,0,23,2026-07-monthly-bulletin.pdf,313.0,256.0
+2026-07,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,748.0,count,-1,64,2026-07-monthly-bulletin.pdf,758.0,457.0
+2026-07,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,24299.0,count,13,-3,2026-07-monthly-bulletin.pdf,21567.0,25037.0
+2026-07,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,21193.0,count,3,3,2026-07-monthly-bulletin.pdf,20649.0,20492.0
+2026-08,2026-11-26,sales,txn_count,residential,,,,txn_count,21840,count,-4,-7,2026-08-monthly-bulletin.pdf,22837,23491
+2026-08,2026-11-26,sales,txn_count,non_residential,,,,txn_count,2190,count,-5,-4,2026-08-monthly-bulletin.pdf,2314,2279
+2026-08,2026-11-26,sales,txn_value,residential,,,,txn_value,17900141705,SAR,-10,-8,2026-08-monthly-bulletin.pdf,19816963079,19562588494
+2026-08,2026-11-26,sales,txn_value,non_residential,,,,txn_value,6505352256,SAR,-59,-29,2026-08-monthly-bulletin.pdf,15718425814,9131877860
+2026-08,2026-11-26,sales,avg_area,residential,,,,avg_area,408,m2,-3,-1,2026-08-monthly-bulletin.pdf,419,413
+2026-08,2026-11-26,sales,avg_area,non_residential,,,,avg_area,28908,m2,-10,-9,2026-08-monthly-bulletin.pdf,31995,31696
+2026-08,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,686324,SAR,-4,-8,2026-08-monthly-bulletin.pdf,715004,745857
+2026-08,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,2069384,SAR,2,-16,2026-08-monthly-bulletin.pdf,2030626,2462010
+2026-08,2026-11-26,rental,contract_count,residential,,,,contract_count,309032,count,9,35,2026-08-monthly-bulletin.pdf,284044,229565
+2026-08,2026-11-26,rental,contract_count,non_residential,,,,contract_count,72887,count,1,43,2026-08-monthly-bulletin.pdf,71906,51104
+2026-08,2026-11-26,rental,transaction_count,residential,,,,transaction_count,343723,count,9,36,2026-08-monthly-bulletin.pdf,315853,252703
+2026-08,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,102580,count,1,42,2026-08-monthly-bulletin.pdf,102069,72475
+2026-08,2026-11-26,rental,transaction_value,residential,,,,transaction_value,5585534644,SAR,0,28,2026-08-monthly-bulletin.pdf,5588078181,4347523317
+2026-08,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,5029590947,SAR,0,37,2026-08-monthly-bulletin.pdf,5012487701,3679998382
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,11653,count,-5,-14,2026-08-monthly-bulletin.pdf,12234,13518
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,782,count,-4,-8,2026-08-monthly-bulletin.pdf,818,852
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,972,count,-1,40,2026-08-monthly-bulletin.pdf,981,694
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,5051,count,-5,-15,2026-08-monthly-bulletin.pdf,5324,5949
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,2248,count,-6,21,2026-08-monthly-bulletin.pdf,2382,1857
+2026-08,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,1134,count,3,83,2026-08-monthly-bulletin.pdf,1098,621
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,7807586277,SAR,-20,-22,2026-08-monthly-bulletin.pdf,9820170386,9947766688
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,932821062,SAR,-5,-12,2026-08-monthly-bulletin.pdf,984439477,1057998085
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,821289061,SAR,-6,32,2026-08-monthly-bulletin.pdf,873036106,620516104
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,3145117472,SAR,-8,-20,2026-08-monthly-bulletin.pdf,3403753988,3941333745
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,3027853049,SAR,-14,-2,2026-08-monthly-bulletin.pdf,3524644254,3091750434
+2026-08,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,2165474784,SAR,79,140,2026-08-monthly-bulletin.pdf,1210918867,903223437
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,546,m2,-2,-1,2026-08-monthly-bulletin.pdf,558,552
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,290,m2,-3,-2,2026-08-monthly-bulletin.pdf,299,296
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,205,m2,1,2,2026-08-monthly-bulletin.pdf,203,200
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,160,m2,1,-1,2026-08-monthly-bulletin.pdf,158,162
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,463,m2,2,12,2026-08-monthly-bulletin.pdf,454,413
+2026-08,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,232,m2,0,-35,2026-08-monthly-bulletin.pdf,232,354
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,525793,SAR,-6,-11,2026-08-monthly-bulletin.pdf,559697,593389
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1172419,SAR,0,-5,2026-08-monthly-bulletin.pdf,1178311,1228298
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,825918,SAR,-3,-5,2026-08-monthly-bulletin.pdf,847489,872096
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,628750,SAR,-6,-6,2026-08-monthly-bulletin.pdf,668118,667223
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1298735,SAR,-5,-22,2026-08-monthly-bulletin.pdf,1369165,1658840
+2026-08,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,815347,SAR,0,-6,2026-08-monthly-bulletin.pdf,815615,863552
+2026-08,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,6623.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,5489.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3685.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1973.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1244.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,9315606226.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,7159445499.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,3728253804.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,1716799107.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,569151689.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,145714.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,112589.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,69885.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,25823.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,22172.0,count,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,4515375515.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2862946415.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1365738256.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,555042767.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,350279199.0,SAR,,,2026-08-monthly-bulletin.pdf,,
+2026-08,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,221.0,count,-8,50,2026-08-monthly-bulletin.pdf,239.0,147.0
+2026-08,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,29.0,count,-6,81,2026-08-monthly-bulletin.pdf,31.0,16.0
+2026-08,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,9818.0,count,8,96,2026-08-monthly-bulletin.pdf,9130.0,5005.0
+2026-08,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,3044.0,count,0,8,2026-08-monthly-bulletin.pdf,3053.0,2806.0
+2026-08,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,1.0,count,-95,-90,2026-08-monthly-bulletin.pdf,22.0,10.0
+2026-08,2026-11-26,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,3.0,count,0,,2026-08-monthly-bulletin.pdf,3.0,
+2026-08,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,95.0,count,-14,46,2026-08-monthly-bulletin.pdf,110.0,65.0
+2026-08,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,349.0,count,3,-8,2026-08-monthly-bulletin.pdf,339.0,380.0
+2026-08,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,341.0,count,4,9,2026-08-monthly-bulletin.pdf,327.0,312.0
+2026-08,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,272.0,count,15,25,2026-08-monthly-bulletin.pdf,237.0,217.0
+2026-08,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,272.0,count,-6,-2,2026-08-monthly-bulletin.pdf,288.0,277.0
+2026-08,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1936.0,count,7,-17,2026-08-monthly-bulletin.pdf,1804.0,2341.0
+2026-08,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,16143.0,count,26,6,2026-08-monthly-bulletin.pdf,12819.0,15287.0
+2026-08,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,7165.0,count,9,16,2026-08-monthly-bulletin.pdf,6558.0,6196.0
+2026-08,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,10097.0,count,14,4,2026-08-monthly-bulletin.pdf,8844.0,9706.0
+2026-08,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3815.0,count,11,16,2026-08-monthly-bulletin.pdf,3428.0,3288.0
+2026-08,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,10250.0,count,10,15,2026-08-monthly-bulletin.pdf,9311.0,8943.0
+2026-08,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,182.0,count,-28,-59,2026-08-monthly-bulletin.pdf,254.0,442.0
+2026-08,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,345.0,count,10,28,2026-08-monthly-bulletin.pdf,314.0,269.0
+2026-08,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,692.0,count,-7,69,2026-08-monthly-bulletin.pdf,748.0,409.0
+2026-08,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,29275.0,count,20,-5,2026-08-monthly-bulletin.pdf,24299.0,30878.0
+2026-08,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,22633.0,count,7,6,2026-08-monthly-bulletin.pdf,21193.0,21369.0
+2026-09,2026-11-26,sales,txn_count,residential,,,,txn_count,19911,count,-9,-13,2026-09-monthly-bulletin.pdf,21840,22794
+2026-09,2026-11-26,sales,txn_count,non_residential,,,,txn_count,2080,count,-5,-13,2026-09-monthly-bulletin.pdf,2190,2402
+2026-09,2026-11-26,sales,txn_value,residential,,,,txn_value,14939107906,SAR,-17,-19,2026-09-monthly-bulletin.pdf,17900141705,18412541776
+2026-09,2026-11-26,sales,txn_value,non_residential,,,,txn_value,12825162099,SAR,97,-15,2026-09-monthly-bulletin.pdf,6505352256,15177561148
+2026-09,2026-11-26,sales,avg_area,residential,,,,avg_area,392,m2,-4,-7,2026-09-monthly-bulletin.pdf,408,423
+2026-09,2026-11-26,sales,avg_area,non_residential,,,,avg_area,22349,m2,-23,-29,2026-09-monthly-bulletin.pdf,28908,31353
+2026-09,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,656898,SAR,-4,-13,2026-09-monthly-bulletin.pdf,686324,751302
+2026-09,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,1838358,SAR,-11,-19,2026-09-monthly-bulletin.pdf,2069384,2267358
+2026-09,2026-11-26,rental,contract_count,residential,,,,contract_count,284272,count,-8,36,2026-09-monthly-bulletin.pdf,309032,209482
+2026-09,2026-11-26,rental,contract_count,non_residential,,,,contract_count,68817,count,-6,38,2026-09-monthly-bulletin.pdf,72887,49791
+2026-09,2026-11-26,rental,transaction_count,residential,,,,transaction_count,314985,count,-8,36,2026-09-monthly-bulletin.pdf,343723,230973
+2026-09,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,98850,count,-4,40,2026-09-monthly-bulletin.pdf,102580,70735
+2026-09,2026-11-26,rental,transaction_value,residential,,,,transaction_value,5298638605,SAR,-5,19,2026-09-monthly-bulletin.pdf,5585534644,4451339770
+2026-09,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,4088205698,SAR,-19,17,2026-09-monthly-bulletin.pdf,5029590947,3492696356
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,10219,count,-12,-23,2026-09-monthly-bulletin.pdf,11653,13186
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,751,count,-4,-32,2026-09-monthly-bulletin.pdf,782,1098
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,1207,count,24,73,2026-09-monthly-bulletin.pdf,972,697
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,4698,count,-7,-13,2026-09-monthly-bulletin.pdf,5051,5423
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,1965,count,-13,12,2026-09-monthly-bulletin.pdf,2248,1756
+2026-09,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,1071,count,-6,69,2026-09-monthly-bulletin.pdf,1134,634
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,6419932148,SAR,-18,-32,2026-09-monthly-bulletin.pdf,7807586277,9478323019
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,876060157,SAR,-6,-31,2026-09-monthly-bulletin.pdf,932821062,1277259065
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,923665852,SAR,12,42,2026-09-monthly-bulletin.pdf,821289061,648977633
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,2886754057,SAR,-8,-21,2026-09-monthly-bulletin.pdf,3145117472,3640989875
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,2646853101,SAR,-13,-5,2026-09-monthly-bulletin.pdf,3027853049,2778525379
+2026-09,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,1185842591,SAR,-45,102,2026-09-monthly-bulletin.pdf,2165474784,588466804
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,535,m2,-2,-4,2026-09-monthly-bulletin.pdf,546,560
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,295,m2,2,4,2026-09-monthly-bulletin.pdf,290,284
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,187,m2,-9,-8,2026-09-monthly-bulletin.pdf,205,202
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,156,m2,-3,-3,2026-09-monthly-bulletin.pdf,160,161
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,463,m2,0,18,2026-09-monthly-bulletin.pdf,463,391
+2026-09,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,261,m2,13,-38,2026-09-monthly-bulletin.pdf,232,418
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,477811,SAR,-9,-23,2026-09-monthly-bulletin.pdf,525793,616875
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1167365,SAR,0,1,2026-09-monthly-bulletin.pdf,1172419,1153093
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,742584,SAR,-10,-18,2026-09-monthly-bulletin.pdf,825918,900102
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,615690,SAR,-2,-10,2026-09-monthly-bulletin.pdf,628750,684054
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1316537,SAR,1,-17,2026-09-monthly-bulletin.pdf,1298735,1584884
+2026-09,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,759842,SAR,-7,14,2026-09-monthly-bulletin.pdf,815347,669195
+2026-09,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,6447.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,4667.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,3362.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1747.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1204.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,10470798801.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,9055112709.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,4718555756.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,1316572819.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,524098472.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,133835.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,107101.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,65737.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,23069.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,19854.0,count,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,3900599731.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2425413826.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1384526886.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,443363200.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,308457341.0,SAR,,,2026-09-monthly-bulletin.pdf,,
+2026-09,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,141.0,count,-36,5,2026-09-monthly-bulletin.pdf,221.0,134.0
+2026-09,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,23.0,count,-21,53,2026-09-monthly-bulletin.pdf,29.0,15.0
+2026-09,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,4013.0,count,-59,-14,2026-09-monthly-bulletin.pdf,9818.0,4674.0
+2026-09,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,2180.0,count,-28,-23,2026-09-monthly-bulletin.pdf,3044.0,2839.0
+2026-09,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,5.0,count,400,-38,2026-09-monthly-bulletin.pdf,1.0,8.0
+2026-09,2026-11-26,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,1.0,count,-67,-50,2026-09-monthly-bulletin.pdf,3.0,2.0
+2026-09,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,78.0,count,-18,-8,2026-09-monthly-bulletin.pdf,95.0,85.0
+2026-09,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,301.0,count,-14,12,2026-09-monthly-bulletin.pdf,349.0,268.0
+2026-09,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,347.0,count,2,8,2026-09-monthly-bulletin.pdf,341.0,321.0
+2026-09,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,231.0,count,-15,7,2026-09-monthly-bulletin.pdf,272.0,215.0
+2026-09,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,302.0,count,11,6,2026-09-monthly-bulletin.pdf,272.0,286.0
+2026-09,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1891.0,count,-2,-2,2026-09-monthly-bulletin.pdf,1936.0,1928.0
+2026-09,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,13747.0,count,-15,18,2026-09-monthly-bulletin.pdf,16143.0,11672.0
+2026-09,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,6665.0,count,-7,15,2026-09-monthly-bulletin.pdf,7165.0,5788.0
+2026-09,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,9305.0,count,-8,-1,2026-09-monthly-bulletin.pdf,10097.0,9377.0
+2026-09,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3579.0,count,-6,14,2026-09-monthly-bulletin.pdf,3815.0,3138.0
+2026-09,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,10360.0,count,1,19,2026-09-monthly-bulletin.pdf,10250.0,8685.0
+2026-09,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,340.0,count,87,-34,2026-09-monthly-bulletin.pdf,182.0,515.0
+2026-09,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,311.0,count,-10,10,2026-09-monthly-bulletin.pdf,345.0,283.0
+2026-09,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,662.0,count,-4,50,2026-09-monthly-bulletin.pdf,692.0,440.0
+2026-09,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,26204.0,count,-10,-1,2026-09-monthly-bulletin.pdf,29275.0,26504.0
+2026-09,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,21854.0,count,-3,6,2026-09-monthly-bulletin.pdf,22633.0,20618.0
+2026-10,2026-11-26,sales,txn_count,residential,,,,txn_count,16738,count,-16,-30,2026-10-monthly-bulletin.pdf,19911,24025
+2026-10,2026-11-26,sales,txn_count,non_residential,,,,txn_count,1823,count,-12,-35,2026-10-monthly-bulletin.pdf,2080,2804
+2026-10,2026-11-26,sales,txn_value,residential,,,,txn_value,13333403097,SAR,-11,-32,2026-10-monthly-bulletin.pdf,14939107906,19726608734
+2026-10,2026-11-26,sales,txn_value,non_residential,,,,txn_value,14561964137,SAR,14,-45,2026-10-monthly-bulletin.pdf,12825162099,26701206080
+2026-10,2026-11-26,sales,avg_area,residential,,,,avg_area,402,m2,3,-6,2026-10-monthly-bulletin.pdf,392,426
+2026-10,2026-11-26,sales,avg_area,non_residential,,,,avg_area,24365,m2,9,9,2026-10-monthly-bulletin.pdf,22349,22294
+2026-10,2026-11-26,sales,avg_txn_value,residential,,,,avg_txn_value,674938,SAR,3,-10,2026-10-monthly-bulletin.pdf,656898,748177
+2026-10,2026-11-26,sales,avg_txn_value,non_residential,,,,avg_txn_value,1926949,SAR,5,-29,2026-10-monthly-bulletin.pdf,1838358,2722513
+2026-10,2026-11-26,rental,contract_count,residential,,,,contract_count,269905,count,-5,27,2026-10-monthly-bulletin.pdf,284272,212284
+2026-10,2026-11-26,rental,contract_count,non_residential,,,,contract_count,71603,count,4,41,2026-10-monthly-bulletin.pdf,68817,50762
+2026-10,2026-11-26,rental,transaction_count,residential,,,,transaction_count,300429,count,-5,29,2026-10-monthly-bulletin.pdf,314985,232268
+2026-10,2026-11-26,rental,transaction_count,non_residential,,,,transaction_count,98968,count,0,41,2026-10-monthly-bulletin.pdf,98850,70077
+2026-10,2026-11-26,rental,transaction_value,residential,,,,transaction_value,4881623361,SAR,-8,10,2026-10-monthly-bulletin.pdf,5298638605,4435316786
+2026-10,2026-11-26,rental,transaction_value,non_residential,,,,transaction_value,5112206577,SAR,25,46,2026-10-monthly-bulletin.pdf,4088205698,3497866569
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,land,,,txn_count,8291,count,-19,-43,2026-10-monthly-bulletin.pdf,10219,14535
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,duplex,,,txn_count,762,count,1,-3,2026-10-monthly-bulletin.pdf,751,787
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,floor,,,txn_count,827,count,-31,12,2026-10-monthly-bulletin.pdf,1207,740
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,apartment,,,txn_count,3891,count,-17,-31,2026-10-monthly-bulletin.pdf,4698,5673
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,villa,,,txn_count,1834,count,-7,2,2026-10-monthly-bulletin.pdf,1965,1805
+2026-10,2026-11-26,residential_breakdown,txn_count,residential,other,,,txn_count,1133,count,6,134,2026-10-monthly-bulletin.pdf,1071,485
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,land,,,txn_value,5465693874,SAR,-15,-52,2026-10-monthly-bulletin.pdf,6419932148,11496416510
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,duplex,,,txn_value,736055127,SAR,-16,-16,2026-10-monthly-bulletin.pdf,876060157,877281999
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,floor,,,txn_value,638239543,SAR,-31,0,2026-10-monthly-bulletin.pdf,923665852,636024863
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,apartment,,,txn_value,2518140002,SAR,-13,-33,2026-10-monthly-bulletin.pdf,2886754057,3739532725
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,villa,,,txn_value,2481933362,SAR,-6,-4,2026-10-monthly-bulletin.pdf,2646853101,2585167060
+2026-10,2026-11-26,residential_breakdown,txn_value,residential,other,,,txn_value,1493341189,SAR,26,281,2026-10-monthly-bulletin.pdf,1185842591,392185577
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,land,,,avg_area,556,m2,4,0,2026-10-monthly-bulletin.pdf,535,555
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,duplex,,,avg_area,289,m2,-2,-3,2026-10-monthly-bulletin.pdf,295,297
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,floor,,,avg_area,201,m2,8,3,2026-10-monthly-bulletin.pdf,187,196
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,apartment,,,avg_area,159,m2,2,-2,2026-10-monthly-bulletin.pdf,156,162
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,villa,,,avg_area,466,m2,1,18,2026-10-monthly-bulletin.pdf,463,395
+2026-10,2026-11-26,residential_breakdown,avg_area,residential,other,,,avg_area,232,m2,-11,-28,2026-10-monthly-bulletin.pdf,261,323
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,497660,SAR,4,-25,2026-10-monthly-bulletin.pdf,477811,667976
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,1102965,SAR,-6,-2,2026-10-monthly-bulletin.pdf,1167365,1129852
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,772033,SAR,4,-8,2026-10-monthly-bulletin.pdf,742584,836821
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,619533,SAR,1,-7,2026-10-monthly-bulletin.pdf,615690,663280
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1321759,SAR,0,-6,2026-10-monthly-bulletin.pdf,1316537,1410225
+2026-10,2026-11-26,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,707440,SAR,-7,11,2026-10-monthly-bulletin.pdf,759842,638408
+2026-10,2026-11-26,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,5297.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,4501.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,2624.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1583.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_count,,,منطقة عسير,,region_txn_count,975.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,9403017303.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,7492888545.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,4507454222.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_value,,,منطقة عسير,,region_txn_value,4189261916.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,945013813.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,131447.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,100569.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,66478.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,22306.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,19068.0,count,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,4214038313.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,2516846623.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1485627588.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,529550812.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,320663050.0,SAR,,,2026-10-monthly-bulletin.pdf,,
+2026-10,2026-11-26,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,123.0,count,-13,7,2026-10-monthly-bulletin.pdf,141.0,115.0
+2026-10,2026-11-26,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,22.0,count,-4,100,2026-10-monthly-bulletin.pdf,23.0,11.0
+2026-10,2026-11-26,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,3104.0,count,-23,-30,2026-10-monthly-bulletin.pdf,4013.0,4418.0
+2026-10,2026-11-26,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1702.0,count,-22,-16,2026-10-monthly-bulletin.pdf,2180.0,2025.0
+2026-10,2026-11-26,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,3.0,count,-40,-50,2026-10-monthly-bulletin.pdf,5.0,6.0
+2026-10,2026-11-26,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,2.0,count,100,0,2026-10-monthly-bulletin.pdf,1.0,2.0
+2026-10,2026-11-26,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,77.0,count,-1,4,2026-10-monthly-bulletin.pdf,78.0,74.0
+2026-10,2026-11-26,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,232.0,count,-23,-13,2026-10-monthly-bulletin.pdf,301.0,267.0
+2026-10,2026-11-26,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,257.0,count,-26,-13,2026-10-monthly-bulletin.pdf,347.0,294.0
+2026-10,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,208.0,count,-10,22,2026-10-monthly-bulletin.pdf,231.0,171.0
+2026-10,2026-11-26,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,221.0,count,-27,-13,2026-10-monthly-bulletin.pdf,302.0,253.0
+2026-10,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1980.0,count,5,5,2026-10-monthly-bulletin.pdf,1891.0,1880.0
+2026-10,2026-11-26,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,12407.0,count,-10,6,2026-10-monthly-bulletin.pdf,13747.0,11661.0
+2026-10,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,5934.0,count,-11,9,2026-10-monthly-bulletin.pdf,6665.0,5446.0
+2026-10,2026-11-26,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,8555.0,count,-8,-4,2026-10-monthly-bulletin.pdf,9305.0,8897.0
+2026-10,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3523.0,count,-2,24,2026-10-monthly-bulletin.pdf,3579.0,2845.0
+2026-10,2026-11-26,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,10207.0,count,-1,25,2026-10-monthly-bulletin.pdf,10360.0,8171.0
+2026-10,2026-11-26,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,584.0,count,72,32,2026-10-monthly-bulletin.pdf,340.0,442.0
+2026-10,2026-11-26,brokerage_contracts,other_contracts,individuals,,,,other_contracts,260.0,count,-16,21,2026-10-monthly-bulletin.pdf,311.0,215.0
+2026-10,2026-11-26,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,554.0,count,-16,21,2026-10-monthly-bulletin.pdf,662.0,457.0
+2026-10,2026-11-26,real_estate_ads,sale_ads,,,,,sale_ads,21989.0,count,-16,-11,2026-10-monthly-bulletin.pdf,26204.0,24780.0
+2026-10,2026-11-26,real_estate_ads,rent_ads,,,,,rent_ads,21381.0,count,-2,9,2026-10-monthly-bulletin.pdf,21854.0,19686.0
+2026-11,2026-12-20,sales,txn_count,residential,,,,txn_count,19099,count,14,0,2026-11-monthly-bulletin.pdf,16738,19093
+2026-11,2026-12-20,sales,txn_count,non_residential,,,,txn_count,1892,count,4,-22,2026-11-monthly-bulletin.pdf,1823,2437
+2026-11,2026-12-20,sales,txn_value,residential,,,,txn_value,16162733775,SAR,21,-1,2026-11-monthly-bulletin.pdf,13333403097,16265212791
+2026-11,2026-12-20,sales,txn_value,non_residential,,,,txn_value,9107399805,SAR,-37,11,2026-11-monthly-bulletin.pdf,14561964137,8175519693
+2026-11,2026-12-20,sales,avg_area,residential,,,,avg_area,378,m2,-6,-11,2026-11-monthly-bulletin.pdf,402,423
+2026-11,2026-12-20,sales,avg_area,non_residential,,,,avg_area,36496,m2,50,25,2026-11-monthly-bulletin.pdf,24365,29129
+2026-11,2026-12-20,sales,avg_txn_value,residential,,,,avg_txn_value,716672,SAR,6,-2,2026-11-monthly-bulletin.pdf,674938,732967
+2026-11,2026-12-20,sales,avg_txn_value,non_residential,,,,avg_txn_value,2025488,SAR,5,-13,2026-11-monthly-bulletin.pdf,1926949,2331919
+2026-11,2026-12-20,rental,contract_count,residential,,,,contract_count,278369,count,3,26,2026-11-monthly-bulletin.pdf,269905,220849
+2026-11,2026-12-20,rental,contract_count,non_residential,,,,contract_count,85250,count,19,58,2026-11-monthly-bulletin.pdf,71603,53965
+2026-11,2026-12-20,rental,transaction_count,residential,,,,transaction_count,308639,count,3,26,2026-11-monthly-bulletin.pdf,300429,244169
+2026-11,2026-12-20,rental,transaction_count,non_residential,,,,transaction_count,120761,count,22,60,2026-11-monthly-bulletin.pdf,98968,75446
+2026-11,2026-12-20,rental,transaction_value,residential,,,,transaction_value,5342294431,SAR,9,12,2026-11-monthly-bulletin.pdf,4881623361,4770768185
+2026-11,2026-12-20,rental,transaction_value,non_residential,,,,transaction_value,5708315801,SAR,12,52,2026-11-monthly-bulletin.pdf,5112206577,3745794836
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,land,,,txn_count,8530,count,3,-26,2026-11-monthly-bulletin.pdf,8291,11521
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,duplex,,,txn_count,1044,count,37,71,2026-11-monthly-bulletin.pdf,762,611
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,floor,,,txn_count,848,count,3,34,2026-11-monthly-bulletin.pdf,827,634
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,apartment,,,txn_count,4655,count,20,-4,2026-11-monthly-bulletin.pdf,3891,4848
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,villa,,,txn_count,2530,count,38,130,2026-11-monthly-bulletin.pdf,1834,1102
+2026-11,2026-12-20,residential_breakdown,txn_count,residential,other,,,txn_count,1492,count,32,296,2026-11-monthly-bulletin.pdf,1133,377
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,land,,,txn_value,6051817830,SAR,11,-37,2026-11-monthly-bulletin.pdf,5465693874,9627096897
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,duplex,,,txn_value,1015947261,SAR,38,48,2026-11-monthly-bulletin.pdf,736055127,685147252
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,floor,,,txn_value,664694361,SAR,4,21,2026-11-monthly-bulletin.pdf,638239543,547682811
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,apartment,,,txn_value,2855547325,SAR,13,-8,2026-11-monthly-bulletin.pdf,2518140002,3087115907
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,villa,,,txn_value,3954750331,SAR,59,102,2026-11-monthly-bulletin.pdf,2481933362,1960383954
+2026-11,2026-12-20,residential_breakdown,txn_value,residential,other,,,txn_value,1619976667,SAR,8,353,2026-11-monthly-bulletin.pdf,1493341189,357785970
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,land,,,avg_area,535,m2,-4,-3,2026-11-monthly-bulletin.pdf,556,554
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,duplex,,,avg_area,273,m2,-6,-10,2026-11-monthly-bulletin.pdf,289,303
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,floor,,,avg_area,203,m2,1,2,2026-11-monthly-bulletin.pdf,201,199
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,apartment,,,avg_area,163,m2,2,1,2026-11-monthly-bulletin.pdf,159,161
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,villa,,,avg_area,442,m2,-5,4,2026-11-monthly-bulletin.pdf,466,424
+2026-11,2026-12-20,residential_breakdown,avg_area,residential,other,,,avg_area,222,m2,-5,-41,2026-11-monthly-bulletin.pdf,232,373
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,land,,,avg_txn_value,557539,SAR,12,-13,2026-11-monthly-bulletin.pdf,497660,643926
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,duplex,,,avg_txn_value,981229,SAR,-11,-13,2026-11-monthly-bulletin.pdf,1102965,1133082
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,floor,,,avg_txn_value,783792,SAR,2,-6,2026-11-monthly-bulletin.pdf,772033,836611
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,apartment,,,avg_txn_value,615445,SAR,-1,-5,2026-11-monthly-bulletin.pdf,619533,644621
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,villa,,,avg_txn_value,1256223,SAR,-5,-24,2026-11-monthly-bulletin.pdf,1321759,1660281
+2026-11,2026-12-20,residential_breakdown,avg_txn_value,residential,other,,,avg_txn_value,711491,SAR,1,7,2026-11-monthly-bulletin.pdf,707440,666697
+2026-11,2026-12-20,top_regions_sales,region_txn_count,,,منطقة الرياض,,region_txn_count,6378.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,5301.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_count,,,المنطقة الشرقية,,region_txn_count,2874.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_count,,,منطقة القصيم,,region_txn_count,1445.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,1297.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_value,,,منطقة الرياض,,region_txn_value,10385436291.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,6897049105.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_value,,,المنطقة الشرقية,,region_txn_value,3025444022.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,2776639129.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_sales,region_txn_value,,,منطقة القصيم,,region_txn_value,515417048.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_count,,,منطقة الرياض,,region_txn_count,137832.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_count,,,منطقة مكة المكرمة,,region_txn_count,117107.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_count,,,المنطقة الشرقية,,region_txn_count,67912.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_count,,,منطقة المدينة المنورة,,region_txn_count,23732.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_count,,,منطقة عسير,,region_txn_count,18057.0,count,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_value,,,منطقة الرياض,,region_txn_value,4584558549.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_value,,,منطقة مكة المكرمة,,region_txn_value,3134314051.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_value,,,المنطقة الشرقية,,region_txn_value,1499407099.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_value,,,منطقة المدينة المنورة,,region_txn_value,559492742.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,top_regions_rental,region_txn_value,,,منطقة عسير,,region_txn_value,309023172.0,SAR,,,2026-11-monthly-bulletin.pdf,,
+2026-11,2026-12-20,brokerage_licenses,property_management_licenses,establishments,,,,property_management_licenses,107.0,count,-13,10,2026-11-monthly-bulletin.pdf,123.0,97.0
+2026-11,2026-12-20,brokerage_licenses,facility_management_licenses,establishments,,,,facility_management_licenses,19.0,count,-14,73,2026-11-monthly-bulletin.pdf,22.0,11.0
+2026-11,2026-12-20,brokerage_licenses,brokerage_licenses,individuals,,,,brokerage_licenses,2865.0,count,-8,-25,2026-11-monthly-bulletin.pdf,3104.0,3800.0
+2026-11,2026-12-20,brokerage_licenses,brokerage_licenses,establishments,,,,brokerage_licenses,1520.0,count,-11,-2,2026-11-monthly-bulletin.pdf,1702.0,1544.0
+2026-11,2026-12-20,brokerage_licenses,consulting_licenses,individuals,,,,consulting_licenses,3.0,count,0,,2026-11-monthly-bulletin.pdf,3.0,0.0
+2026-11,2026-12-20,brokerage_licenses,consulting_licenses,establishments,,,,consulting_licenses,0.0,count,-100,,2026-11-monthly-bulletin.pdf,2.0,0.0
+2026-11,2026-12-20,brokerage_licenses,auction_licenses,establishments,,,,auction_licenses,60.0,count,-22,-8,2026-11-monthly-bulletin.pdf,77.0,65.0
+2026-11,2026-12-20,brokerage_contracts,sale_brokerage_contracts,individuals,,,,sale_brokerage_contracts,262.0,count,13,18,2026-11-monthly-bulletin.pdf,232.0,222.0
+2026-11,2026-12-20,brokerage_contracts,sale_brokerage_contracts,establishments,,,,sale_brokerage_contracts,222.0,count,-14,-1,2026-11-monthly-bulletin.pdf,257.0,224.0
+2026-11,2026-12-20,brokerage_contracts,leasing_brokerage_contracts,individuals,,,,leasing_brokerage_contracts,181.0,count,-13,5,2026-11-monthly-bulletin.pdf,208.0,173.0
+2026-11,2026-12-20,brokerage_contracts,leasing_brokerage_contracts,establishments,,,,leasing_brokerage_contracts,216.0,count,-2,0,2026-11-monthly-bulletin.pdf,221.0,217.0
+2026-11,2026-12-20,brokerage_contracts,marketing_brokerage_contracts,individuals,,,,marketing_brokerage_contracts,1609.0,count,-19,4,2026-11-monthly-bulletin.pdf,1980.0,1551.0
+2026-11,2026-12-20,brokerage_contracts,marketing_brokerage_contracts,establishments,,,,marketing_brokerage_contracts,10957.0,count,-12,-3,2026-11-monthly-bulletin.pdf,12407.0,11269.0
+2026-11,2026-12-20,brokerage_contracts,marketing_sale_brokerage_contracts,individuals,,,,marketing_sale_brokerage_contracts,4879.0,count,-18,1,2026-11-monthly-bulletin.pdf,5934.0,4828.0
+2026-11,2026-12-20,brokerage_contracts,marketing_sale_brokerage_contracts,establishments,,,,marketing_sale_brokerage_contracts,8106.0,count,-5,3,2026-11-monthly-bulletin.pdf,8555.0,7903.0
+2026-11,2026-12-20,brokerage_contracts,marketing_leasing_brokerage_contracts,individuals,,,,marketing_leasing_brokerage_contracts,3105.0,count,-12,19,2026-11-monthly-bulletin.pdf,3523.0,2607.0
+2026-11,2026-12-20,brokerage_contracts,marketing_leasing_brokerage_contracts,establishments,,,,marketing_leasing_brokerage_contracts,9831.0,count,-4,30,2026-11-monthly-bulletin.pdf,10207.0,7551.0
+2026-11,2026-12-20,brokerage_contracts,auction_contracts,establishments,,,,auction_contracts,324.0,count,-45,-8,2026-11-monthly-bulletin.pdf,584.0,352.0
+2026-11,2026-12-20,brokerage_contracts,other_contracts,individuals,,,,other_contracts,235.0,count,-10,-4,2026-11-monthly-bulletin.pdf,260.0,245.0
+2026-11,2026-12-20,brokerage_contracts,consulting_contracts,establishments,,,,consulting_contracts,582.0,count,5,60,2026-11-monthly-bulletin.pdf,554.0,364.0
+2026-11,2026-12-20,real_estate_ads,sale_ads,,,,,sale_ads,20141.0,count,-8,-12,2026-11-monthly-bulletin.pdf,21989.0,22839.0
+2026-11,2026-12-20,real_estate_ads,rent_ads,,,,,rent_ads,21030.0,count,-2,17,2026-11-monthly-bulletin.pdf,21381.0,18021.0

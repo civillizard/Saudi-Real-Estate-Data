@@ -8,11 +8,11 @@
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: KSA Open Data License](https://img.shields.io/badge/data-KSA%20Open%20Data%20License-green.svg)](LICENSE-DATA.md)
-[![Last Updated](https://img.shields.io/badge/data%20updated-2026--04--11-orange.svg)](CHANGELOG.md)
+[![Last Updated](https://img.shields.io/badge/data%20updated-2026--12--30-orange.svg)](CHANGELOG.md)
 
 🌐 [النسخة العربية](README-AR.md)
 
-Consolidated open data from Saudi Arabia's **Ministry of Justice (MOJ; وزارة العدل)**, **Real Estate General Authority (REGA; الهيئة العامة للعقار)**, **KAPSARC**, and **SAMA (Saudi Central Bank)**, covering **9.5 million** real estate records across **360 CSV files** from 2014 to 2026.
+Consolidated open data from Saudi Arabia's **Ministry of Justice (MOJ; وزارة العدل)**, **Real Estate General Authority (REGA; الهيئة العامة للعقار)**, **KAPSARC**, **GASTAT**, **CMA** and **SAMA (Saudi Central Bank)**, covering **15.7 million** rows across **1,179 CSV files**. Sale records run from 2020 to September 2026.
 
 Saudi real estate data is scattered across multiple government portals, published in inconsistent formats with Arabic-only headers and undocumented schema changes. This project consolidates it into one place with clean documentation, a self-describing metadata registry, quality audits, and initial analysis — making it usable for researchers, analysts, investors, and developers.
 
@@ -33,6 +33,7 @@ This is an experiment in progress. I'm exploring what use cases, correlations, a
 - [Analysis Ideas](#analysis-ideas)
 - [Data Access Patterns](#data-access-patterns)
 - [Data Sources & Update Cadence](#data-sources--update-cadence)
+- [How We Handle Changes at the Source](#how-we-handle-changes-at-the-source)
 - [Legal Status](#legal-status)
 - [Related Resources](#related-resources)
 - [Stay Updated](#stay-updated)
@@ -44,31 +45,38 @@ This is an experiment in progress. I'm exploring what use cases, correlations, a
 
 | Source | Category | Files | Rows | Period | Description |
 |--------|----------|-------|------|--------|-------------|
-| **MOJ** | Sales transactions | 25 | 1,440,000 | 2020–2026 | Individual sale records: price, area, location, classification, reference number |
-| **MOJ** | RE operations (36 types) | 279 | 8,866,000 | 2023–2026 | Mortgages, seizures, transfers, POAs, enforcement, grants, compensation, deed updates, mergers, divisions, monthly aggregates |
-| **MOJ** | Market indices | 3 | 3,000 | 2018–2021 | Historical price indices by region, city, district |
-| **MOJ** | POA (non-RE) + regional quarterlies | 64 | 1,551,000 | 2024–2026 | Power-of-attorney datasets outside the real-estate taxonomy (courts, banks, traffic, civil status, commerce, foreign affairs, universities, boat/fishing licenses, annulled POAs) + REGA regional quarterly sales indicators + Makkah rental indicators. Staged under `moj/opportunistic/` pending reclassification. |
-| **REGA** | Sales indicators | 34 | 21,100 | 2024–2025 | Aggregate sales by region: avg/min/max price per m², deed counts |
-| **REGA** | Rental indicators | 26 | 40,100 | 2019–2026 | Rental market by city for all 13 administrative regions |
-| **REGA** | Other | 2 | 32,700 | 2024–2025 | Gender registration stats, consolidated quarterly report |
+| **MOJ** | Sales transactions | 27 | 1,504,700 | 2020 – Q3 2026 | Individual sale records: price, area, location, classification, reference number |
+| **MOJ** | RE operations (36 types) | 252 | 9,733,000 | 2024 – Q3 2026 | Mortgages, seizures, transfers, real-estate POAs, enforcement, grants, compensation, deed updates, mergers, divisions |
+| **MOJ** | Monthly files | 87 | 2,791,000 | 2023 – Oct 2026 | Monthly operation counts, POAs issued and annulled (`moj/monthly/`) |
+| **MOJ** | Market indices | 13 | 16,200 | 2018–2021 | Historical price indices by region, city, district |
+| **MOJ** | POA (non-RE) | 38 | 1,127,000 | 2024–2026 | Power-of-attorney datasets outside the real-estate taxonomy: courts, banks, vehicles and others (`moj/poa-other/`) |
+| **REGA** | Sales indicators | 81 | 22,100 | 2024 – Q1 2026 | Aggregate sales by region: avg/min/max price per m², deed counts (`rega/quarterlies/sales/`) |
+| **REGA** | Rental indicators | 65 | 96,500 | 2025 – Q1 2026 | Rental market by district for all 13 administrative regions (`rega/quarterlies/rental/`) |
+| **REGA** | Monthly bulletin series | 1 | 877 | Jan – Nov 2026 | Sales, rental, brokerage and advertising indicators read from the monthly bulletins (`rega/bulletins/`) |
+| **REGA** | Other | 15 | 52,700 | 2019–2025 | Earlier rental files, gender registration stats, consolidated quarterly report |
 | **REGA** | Charts | 8 | — | 2024–2025 | Infographic visualizations |
 | **KAPSARC** | RE price indices | 4 | 2,867 | 2014–2024 | National + regional RE price index (2014=100 and 2023=100 base years) |
 | **KAPSARC** | Construction | 1 | 449 | 2014–2024 | Construction cost index by sector and section |
 | **KAPSARC** | Open Data Portal datasets | 11 | 31,300 | 1987–2026 | Housing conditions, household income & expenditure, construction cost series, REPI refreshes — `kapsarc/ods/` (Public Domain) |
-| **CMA** | Statistical bulletins + register | 131 | 9,300 | 2007–2026 | 7 CMA statistical bulletins, 2024 statistical appendix, institutions under CMA supervision — `cma/` |
-| **SAMA** | Finance & mortgage | 9 | 1,091 | 2009–2025 | Bank RE loans, new mortgages by type, finance company exposure, REDF lending, CPI housing |
-| | **Total** | **~690 CSVs** | **~12,500,000** | **1987–2026** | |
+| **CMA** | Statistical bulletins + register | 133 | 4,600 | 2007–2026 | 7 CMA statistical bulletins, 2024 statistical appendix, institutions under CMA supervision, fund tables (`cma/`) |
+| **GASTAT** | Consumer prices, monthly | 1 | 190,600 | 2013 – Nov 2026 | National and regional CPI (2023=100). National housing rents from 2013, regional rents from August 2025 (`gastat/GASTAT-CPI-Monthly-2023base/`) |
+| **GASTAT** | Other | 32 | 21,900 | 2014–2025 | Real estate price index, 2022 census housing tables, earlier CPI tables |
+| **SAMA** | Finance & mortgage tables | 10 | 1,200 | 2009–2025 | Bank RE loans, new mortgages by type, finance company exposure, REDF lending, CPI housing |
+| **SAMA** | Full monthly bulletins | 408 | 110,500 | Feb, Aug, Sep, Oct 2026 editions | Every sheet of the bulletin as CSV, 102 per edition |
+| | **Total** | **1,179 CSVs** | **~15,700,000** | | Not counting `data/` |
 
 ### Key Numbers
 
-- **1.44 million** sale transactions (2020 – Q1 2026) across all 13 Saudi regions, 175 cities, 13,398 neighborhoods
-- **1,426.8 Billion SAR** (~$380B USD) total transaction value over 2020–2025
-- **85% residential**, 10.6% commercial, 4% agricultural, <0.1% industrial
-- **Riyadh** dominates: 34% of all transactions, 49% of total value
-- **Top 5 cities:** Riyadh (330K deals), Jeddah (164K), Buraydah (62K), Makkah (53K), Madinah (52K)
+- **1.50 million** sale transactions (2020 – Q3 2026) across all 13 Saudi regions
+- **SAR 1,469.6 billion** (~$392B USD) total transaction value over 2020–2025
+- **86% residential**, 10% commercial, 4% agricultural, <0.1% industrial
+- **Riyadh Region** leads: 33% of all transactions, 53% of total value over 2020 – Q3 2026. Riyadh city is almost absent from the 2026 files (see [Known Limitations](#known-limitations), point 13)
+- **Top 5 cities:** Riyadh (334K deals), Jeddah (180K), Buraydah (65K), Madinah (58K), Makkah (58K)
 - **36 transaction categories** beyond sales: mortgages, seizures, property divisions, POAs, enforcement (3 sub-types), grants, compensation, ownership rates, monthly aggregates, and more
 
 ---
+
+> **These numbers were corrected in December 2026.** Earlier versions left out all of 2023 Q1 (44,091 deals), because that file names its columns differently. The 2025 Q2 file itself was wrong from 9 April 2026. See [How We Handle Changes at the Source](#how-we-handle-changes-at-the-source).
 
 ## Quick Context — How Saudi RE Data Works
 
@@ -80,7 +88,7 @@ Saudi Arabia has two main entities publishing real estate data:
 
 **KAPSARC** (King Abdullah Petroleum Studies and Research Center) publishes **real estate price indices** from GASTAT data — national and regional, quarterly, going back to 2014. Also construction cost indices and building permits. Free API, no auth needed.
 
-**SAMA** (Saudi Central Bank) publishes the **Monthly Statistical Bulletin** — a 200+ sheet XLSX with bank mortgage data, new residential mortgages by type (houses/apartments/land), finance company RE exposure, REDF lending, and the CPI housing component. Quarterly data going back to 2009.
+**SAMA** (Saudi Central Bank) publishes the **Monthly Statistical Bulletin** — an XLSX workbook of about 100 sheets with bank mortgage data, new residential mortgages by type (houses/apartments/land), finance company RE exposure, REDF lending, and the CPI housing component. Quarterly data going back to 2009.
 
 **Ministry of Municipal, Rural Affairs and Housing (MOMAH; وزارة الشؤون البلدية والقروية والإسكان)** administers zoning, the White Land Tax (رسوم الأراضي البيضاء), and housing policy. Not a direct data source in this repo, but relevant context for regulatory overlay analysis. **Etimad** (the government procurement portal) publishes construction and RE tenders — tracked by the monitor for market supply signals.
 
@@ -96,14 +104,14 @@ MOJ and REGA data is published through the [Saudi National Open Data Portal](htt
 | **Has reference numbers** | Yes | No |
 | **Has rental data** | No | Yes (all 13 regions) |
 | **Has property type (land/villa/apartment)** | Only 2023 Q1-Q3 | Yes (in indicator files) |
-| **Date range** | 2020–2025 (sales), 2024–2025 (ops) | 2024–2025 (sales), 2019–2024 (rental) |
+| **Date range** | 2020 – Q3 2026 (sales), 2024 – Q3 2026 (operations) | 2024 – Q1 2026 (sales), 2019 – Q1 2026 (rental) |
 | **Regional coverage** | All 13 regions | 6 regions (sales), 13 (rental) |
 
 ---
 
 ## Sample Charts
 
-Generated from the [analysis notebooks](notebooks/) using the MOJ sales data:
+Generated from the [analysis notebooks](notebooks/) using the MOJ sales data. The charts were not regenerated for the December 2026 release: they stop at 2025 and do not include its corrections, so 2023 and 2025 can differ from the numbers above.
 
 ### Transaction Volume (2020–2025)
 ![Transaction Volume](notebooks/chart_transaction_volume.png)
@@ -137,12 +145,13 @@ See [notebooks/](notebooks/) for the full code and analysis.
 
 ```
 ├── moj/                              # Ministry of Justice data
-│   ├── sales/                        # 24 quarterly sales + 3 historical index files (2018–2025)
-│   ├── real-estate/                  # 190 files across 36 operation categories (2024–2025)
-│   └── monthly/                      # 52 monthly aggregate files (operations + POAs, 2023–2026)
+│   ├── sales/                        # 27 quarterly sales files + 13 historical index files (2018–2026)
+│   ├── real-estate/                  # 252 files across 36 operation categories (2024–2026)
+│   ├── monthly/                      # 87 monthly files (operation counts + POAs, 2023–2026)
+│   └── poa-other/                    # 38 power-of-attorney files outside real estate
 ├── rega/                             # Real Estate General Authority data
-│   ├── Sales-transaction-*           # Regional quarterly sales indicators
-│   ├── Rental-indicators-*           # Regional rental indicators (all 13 regions)
+│   ├── quarterlies/                  # Regional quarterly sales + rental indicators
+│   ├── bulletins/                    # Monthly bulletin series + source PDFs
 │   ├── charts/                       # 8 infographic visualizations
 │   ├── complementary/                # Supplementary rental data
 │   ├── Open-Data-Toolkit-EN.pdf      # REGA open data methodology guide
@@ -153,7 +162,7 @@ See [notebooks/](notebooks/) for the full code and analysis.
 │   ├── KAPSARC-RE-Index-Regions-*.csv # Regional RE price index
 │   └── KAPSARC-Construction-Cost-Index.csv # Construction cost index by sector
 ├── sama/                             # Saudi Central Bank (SAMA)
-│   ├── SAMA-Monthly-Bulletin-*.xlsx  # Full monthly statistical bulletin (source XLSX)
+│   ├── SAMA-Monthly-Bulletin-*/      # Full monthly bulletin, one CSV per sheet
 │   └── SAMA-Table-*.csv             # Parsed RE sheets: mortgage loans (12e/12f),
 │                                     #   finance company RE exposure (2-1/2-3/2-4/2-7),
 │                                     #   REDF lending (4-2/4-3), CPI housing (8-1)
@@ -161,15 +170,14 @@ See [notebooks/](notebooks/) for the full code and analysis.
 │   ├── region_mapping.csv            # 33 region spelling variants → 13 canonical names
 │   ├── schema.json                   # Compact schema per category (for AI tools)
 │   ├── registry.json                 # Full metadata catalog as JSON
-│   ├── registry_files.csv            # Metadata for all 292 CSVs (from registry)
+│   ├── registry_files.csv            # Metadata for every CSV (from registry)
 │   ├── registry_fields.csv           # Field catalog: types, nulls, min/max, samples
 │   └── registry_enums.csv            # Enum values for categorical fields
 ├── docs/                             # Research, audits, and deep-dives (see below)
 ├── scripts/
-│   ├── build_registry.py             # Metadata registry builder (42 categories)
-│   └── download_new_data.py          # Automated downloader for new MOJ/REGA datasets
-├── monitor/
-│   └── re_data_monitor.py            # Automated new-data detection
+│   ├── build_registry.py             # Metadata registry builder
+│   ├── validate_release.py           # Release check
+│   └── convert_xlsx_to_csv.py        # XLSX to CSV conversion
 ├── notebooks/                        # Sample analyses with charts
 │   ├── 01-transaction-trends.ipynb   # Volume, regional, annual value charts
 │   └── 02-market-indicators.ipynb    # Price/m², classification, heatmap
@@ -221,8 +229,6 @@ This repo includes extensive research and audit documentation. Here's what each 
 |------|---------|
 | [**scripts/build_registry.py**](scripts/build_registry.py) | Scans every `.csv` + `.csv.gz` in the repo and builds the data registry: 5 CSV files + 2 JSON files + a (gitignored) SQLite DB. Consumer-facing docs in [`data/REGISTRY.md`](data/REGISTRY.md). Format details + decompression instructions for `.csv.gz` there too. |
 | [**scripts/validate_release.py**](scripts/validate_release.py) | Audits the release state — flags unaccepted file formats, large uncompressed CSVs, missing READMEs in `/data/`, and stale registry CSVs. Run before publishing or rely on the CI gate ([`.github/workflows/registry-check.yml`](.github/workflows/registry-check.yml)). |
-| [**scripts/download_new_data.py**](scripts/download_new_data.py) | Automated downloader for new MOJ datasets. `--check-updates` detects when the portal silently replaces files with corrected versions. `--redownload-changed` fetches corrected files |
-| [**monitor/re_data_monitor.py**](monitor/re_data_monitor.py) | Daily automated monitor: 21 API endpoints (NHC, REGA, KAPSARC, SAMA, Etimad, Baladiya, MOJ, NHC news), 7 page-change detectors, weekly CDN file-size checks, and opportunistic data capture when new CSV/XLSX files appear |
 
 ---
 
@@ -244,11 +250,19 @@ We've audited the data thoroughly and documented what it **can't** do — so you
 
 7. **REGA sales coverage gaps** — only 6 of 13 regions have REGA sales indicator data. 7 regions (Asir, Qassim, Al Jouf, Northern Borders, Najran, Tabuk, Jazan) have zero REGA sales files. MOJ data covers all 13 regions.
 
-8. **2023 data anomaly** — transaction volume dropped to 140K from 282K in 2021. Also, 2023 Q1 has a different schema (13 columns vs standard 10, includes `نوع العقار`). Reason for the dip is unclear — could be a real market slowdown or a data collection change.
+8. **2023 Q1 has a different layout** — 13 columns instead of 10, with other column names (the price column is `السعر بالريال السعودي`, the date is `M/D/YYYY`). Code written for the standard names (`تاريخ الصفقة ميلادي`, `السعر`) loses the whole quarter without an error. Earlier versions of this README did that and reported 140K deals for 2023; the right number is **183,788**. 2023 is still the lowest full year since 2020, down from 281,883 in 2021.
 
 9. **~~MOJ Transfers Q2/Q3 row count anomaly~~** — *Resolved Apr 9, 2026.* The portal originally uploaded Q2/Q3 as ~93 KB stubs (~800 rows). They were silently replaced with full data (23–28 MB, matching Q1's scale). The corrected files are now in this repo.
 
 10. **Enforcement Sale schema change** — Q1 has 6 columns (includes Hijri date `تاريخ القرارهجري`), while Q2–Q4 have 5 columns (Hijri date dropped). Account for this when merging across quarters.
+
+11. **Blank rows inside two seizure files** — `MOJ-Seizure-2025-Q3-Part1.csv.gz` ends with 174,047 empty rows and `MOJ-Seizure-2026-Q1-Part1.csv.gz` with 158,283. They come from the portal and we keep the files as published. Drop empty rows before you count. The row counts in this README leave them out.
+
+12. **Known gaps** — MOJ POAs issued are missing for June to September 2023 and Property Identity for 2025 Q2: the portal lists these datasets but no longer serves the files. `MOJ-Transfer-Will-No-Ownership-2026-Q2.csv` is empty, because the portal's file for it holds other data (see [below](#how-we-handle-changes-at-the-source)). The same type has not been published for 2026 Q3.
+
+13. **Riyadh city has left the MOJ sales files.** REGA and MOJ announced on 19 May 2026 that property transactions in Riyadh city run only through the Real Estate Registry (السجل العقاري). Other cities are to follow. Riyadh city deals in these files: 15,626 in 2025 Q1, 4,828 in 2025 Q4, 2,889 in 2026 Q1, 1,676 in 2026 Q2 and 1 in 2026 Q3. **Do not read a national or Riyadh trend from these files without this.** We have no deal-level source for the Registry.
+
+14. **MOJ files whose title does not match the content, kept as they are.** `MOJ-Ownership-Men-2025-Q1` to `Q3` hold the women's figures (same content as `MOJ-Ownership-Rate-Women`). `MOJ-RE-Operations-2025-Q1.csv` is the Grant-Alternative file and `MOJ-RE-Operations-2025-Q3.csv` is the Compensation file. Two series are also stored under two names: Enforcement-Sale and Enforcement-Sell-Property for 2025, and `real-estate/MOJ-RE-Operations-YYYY-MNN` and `monthly/MOJ-Monthly-Operations-YYYY-MM`. Count each once. The file and row counts in this README include both copies.
 
 ---
 
@@ -280,8 +294,16 @@ from pathlib import Path
 
 # Load all MOJ sales
 frames = []
-for f in sorted(Path("moj/sales").glob("MOJ-Sales-*.csv")):
+# "*.csv*" also matches the .csv.gz files (2020 Q4, 2021 Q1)
+for f in sorted(Path("moj/sales").glob("MOJ-Sales-*.csv*")):
     df = pd.read_csv(f)
+    # 2023 Q1 uses other column names (one has a space at the end)
+    df = df.rename(columns={
+        "السعر بالريال السعودي": "السعر",
+        "المساحة ": "المساحة",
+        "التاريخ": "تاريخ الصفقة ميلادي",
+        "رقم مرجعي": "الرقم المرجعي للصفقة",
+    })
     frames.append(df)
 sales = pd.concat(frames, ignore_index=True)
 
@@ -339,7 +361,7 @@ sqlite3 registry.db "SELECT DISTINCT canonical_name FROM fields
 | MOJ News (SharePoint API) | [moj.gov.sa](https://www.moj.gov.sa) | As published | Hash change detection |
 | NHC News (Drupal API) | [nhc.sa](https://nhc.sa) | As published | Hash change detection |
 
-The `monitor/` directory contains an automated scanner running daily on a headless Mac. It checks 21 API endpoints, 7 pages, and 3 org dataset feeds. When new CSV/XLSX files are detected, they're automatically downloaded to a staging directory. Email alerts sent via relay.
+We check the sources every day for new files and for changes to files that are already here. The collection code is not part of this repository.
 
 All data was obtained from public, unauthenticated government APIs and portal downloads. No API keys, credentials, or special access were required. The download URL pattern is predictable (`/odp-public/{ORG_ID}/{DATASET_ID}/v{N}/{RESOURCE_NAME}.csv`), so when the resources API returned empty responses for some datasets, we reconstructed the URLs from working sibling datasets in the same category. This recovered 4 of 5 broken files — the technique and results are documented in [docs/MOJ-DATA.md](docs/MOJ-DATA.md#recovery-of-missing-files).
 
@@ -347,9 +369,29 @@ Updates to this repository are tagged by date (e.g., `v2026-03-24`). See [CHANGE
 
 ---
 
+## How We Handle Changes at the Source
+
+Government portals change files after they publish them: a corrected file replaces the old one, a series moves, or a file is uploaded under the wrong title. In 2026 we found that some of these changes had not reached this repository, and that one update in April had replaced a good file with a wrong one. This is what we do now.
+
+| What changed at the source | What we do now | Effect here |
+|---|---|---|
+| **The MOJ portal puts a corrected file at a new address (`/v2/`)** and the old address keeps the old file | We read the address from the portal's own listing. A replaced file is held for review and does not overwrite ours on its own. Limit: a correction that keeps the same file ID and the same size is not seen | 3 enforcement files for 2026 Q1 corrected |
+| **A file holds another period or another dataset than its title says** | Every MOJ file is checked before we accept it: do the dates match the period in the name, and is the content the same as another file? A file that fails is held back | Sales 2025 Q2 and Release-Seizure 2025 Q2 corrected. The 2026 Q2 "will transfers" upload holds canceled POAs and was not adopted. The 2026 Q2 sales came as a file under the "endowment transfers" title and are stored here as sales |
+| **The same content published under two names** | We compare the content after unzipping, not the file name | 2 duplicate files removed. Older pairs are still here (Known Limitations, point 14) |
+| **MOJ writes part numbers in words** ("الجزء الثاني") instead of digits | Both forms are read | Seizure 2026 Q3 is complete here: `MOJ-Seizure-2026-Q3.csv.gz` is part 1 and `-Part2` is part 2 |
+| **Riyadh city transactions moved to the Real Estate Registry** (REGA and MOJ notice, 19 May 2026) | We publish the MOJ files as they are and state the gap | Riyadh city falls to 1 deal in 2026 Q3 (Known Limitations, point 13) |
+| **SAMA uploads a corrected bulletin under the same title** | We compare the modified date as well as the title, and replace only the sheets that changed | The October 2026 bulletin here is the corrected version of 1 December |
+| **REGA revises the previous month in its next bulletin** | The newest published value is kept. A bulletin section that fails its cross-checks is left out | `rega_bulletin_timeseries.csv` covers January to November 2026 |
+| **REGA's regional quarterly files stop at 2026 Q1** on the portal (checked 30 December 2026) | We follow the monthly bulletins until the quarterly files return. The two are not the same measure, so do not join them into one series | No Q2 or Q3 2026 files in `rega/quarterlies/` |
+| **GASTAT publishes the CPI with base 2023=100**, one workbook per month | The 16 monthly editions are merged into one table with one value per item, region and month. All-items indices start in 2013, regional indices by category start in August 2025 | `gastat/GASTAT-CPI-Monthly-2023base/` |
+
+If you used this repository before December 2026, check whether you used one of the [corrected files](docs/release-notes-v2026-12-30.md#corrections).
+
+---
+
 ## Legal Status
 
-The CSV data files are **unmodified government open data** published under the [KSA Open Data License](https://open.data.gov.sa/en/pages/policies/license).
+The MOJ and REGA CSV files are **unmodified government open data**. SAMA, CMA and GASTAT publish Excel workbooks, which we convert to CSV without changing values, and the REGA bulletin series is read from PDF bulletins. All of it is published under the [KSA Open Data License](https://open.data.gov.sa/en/pages/policies/license).
 
 **Summary:**
 - **Redistribution:** Allowed with attribution
@@ -400,17 +442,18 @@ This repository is structured for automated consumption:
 
 ```
 Dataset: Saudi Real Estate Open Data
-Coverage: 2018-2025, 13 administrative regions, 175 cities
-Sources: MOJ, REGA
-Records: 5,100,000 across 159 CSV files
-Categories: Sales (1.41M), Mortgages (36K), Seizures (737K), Transfers (221K),
-  POAs (758K), Enforcement Sales (8.3K), Property Divisions (90K), and 11 more
+Coverage: 2020 to 2026 Q3 (sales), 13 administrative regions
+Sources: MOJ, REGA, KAPSARC, GASTAT, CMA, SAMA
+Records: ~15,700,000 rows across 1,179 CSV files
+Categories: Sales (1.50M), 36 real-estate operation types (9.73M),
+  monthly operations and POAs (2.79M), non-real-estate POAs (1.13M)
 Formats: CSV (UTF-8-BOM, comma-delimited), SQLite registry, JSON catalog
 Language: Arabic headers with English canonical mappings in registry
 License: KSA Open Data License (redistribution + derivatives allowed with attribution)
 Update frequency: Quarterly (MOJ/REGA sales), monthly (MOJ operations)
 Known gaps: No property-level IDs, land/building type only in 2023 Q1-Q3,
-  33 region spelling variants (mapping file provided)
+  33 region spelling variants (mapping file provided),
+  2023 Q1 sales use other column names, some large files are .csv.gz
 ```
 
 ---

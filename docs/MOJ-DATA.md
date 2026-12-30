@@ -89,14 +89,14 @@ For a cross-source field catalog covering all 159 files (MOJ + REGA) with canoni
 
 ### 1. Sales Transactions (MOJ-Sales/)
 
-**27 files, 179 MB, 1,407,132 transaction rows**
+**40 files: 27 quarterly sales files (1,504,718 rows) + 13 historical index files**
 
 Individual real estate sale transactions registered through MOJ electronic services, judicial authorities, and certified private-sector notaries.
 
-**Date Range:** 2020-01-01 to 2025-12-31 (24 quarterly files)
+**Date Range:** 2020-01-01 to 2026-09-30 (27 quarterly files, 1,504,718 rows). The region, city and classification tables below were made in February 2026 and stop at 2025. Riyadh city is almost absent from the 2026 files, see the README.
 **Coverage:** All 13 administrative regions, 175 cities, 13,398 neighborhoods
-**Total Transaction Value:** 1,426.8 Billion SAR
-**Total Area Transacted:** 8,353 Million m²
+**Total Transaction Value (2020–2025):** 1,469.6 Billion SAR (corrected December 2026: earlier versions left out 2023 Q1)
+**Total Area Transacted:** 8,353 Million m² (calculated in February 2026, not updated)
 
 #### Schema
 
@@ -140,7 +140,7 @@ Note: Some region names have slight Arabic spelling variations across files (e.g
 | 2020 | 276,811 | COVID year — still substantial |
 | 2021 | 281,883 | Peak year |
 | 2022 | 213,754 | Decline |
-| 2023 | 139,697 | Lowest — note: Q3-Q4 filename format changed |
+| 2023 | 183,788 | Lowest year. Q1 (44,091) has other column names and was missing from this table before December 2026 |
 | 2024 | 249,328 | Strong recovery |
 | 2025 | 201,556 | Partial year (Q1-Q4 available) |
 
@@ -230,7 +230,7 @@ Individual transaction-level records for various real estate operations processe
 | **POA RE Fund** | وكالات صندوق التنمية العقارية | 2 (Q1+Q3 2025) | 7,061 | RE Development Fund power of attorney |
 | **Ownership** | نسب ومعدلات التملك العقاري | 3 (Q1-Q3 2025) | 5,210 | Ownership rate statistics |
 | **Old Deed Updates** | تعديل صك قديم | 3 (Q1-Q3 2025) | 1,315 | Old title deed modifications |
-| **Ownership Men** | التملك العقاري للأفراد الرجال | 3 (Q1-Q3 2025) | 417 | Male ownership rates by city (special schema) |
+| **Ownership Men** | التملك العقاري للأفراد الرجال | 3 (Q1-Q3 2025) | 417 | Titled as male ownership, but the 2025 Q1 to Q3 files hold the women's figures (special schema) |
 | **Merge Deed** | دمج صكوك | 3 (Q1-Q3 2025) | 38 | Title deed merging |
 
 #### Special Schemas
@@ -325,7 +325,7 @@ See category breakdown table above for row counts per file.
 
 5. **Index files (2018-2021):** The 3 MOJ-RE-Index files have non-standard headers with "Unnamed" columns — they appear to be pivot-table exports rather than tidy CSV.
 
-6. **2023 data gap:** 2023 has noticeably fewer transactions (139,697) compared to surrounding years. This may reflect a real market slowdown or a data collection change.
+6. **2023 Q1 layout:** 2023 has 183,788 transactions. Q1 uses 13 columns with other names, so code written for the standard layout skips it. The 139,697 given here before December 2026 left out Q1.
 
 ---
 
